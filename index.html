@@ -2,119 +2,2924 @@
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      "colors": {
-        "on-secondary": "#ffffff",
-        "outline-variant": "#c0c8c3",
-        "primary": "#001a12",
-        "surface-variant": "#dde4df",
-        "primary-container": "#013125",
-        "inverse-surface": "#2b322f",
-        "surface": "#f4fbf6",
-        "surface-canvas": "#FFFFFF",
-        "outline": "#717975",
-        "accent-lime": "#A6F134",
-        "surface-container": "#e8f0eb",
-        "surface-container-lowest": "#ffffff",
-        "tertiary-container": "#232c27",
-        "border-subtle": "#E9ECE8",
-        "surface-container-high": "#e3eae5",
-        "on-secondary-fixed-variant": "#314f00",
-        "primary-fixed": "#bfecda",
-        "on-surface-variant": "#414845",
-        "inverse-on-surface": "#ebf2ed",
-        "primary-fixed-dim": "#a3d0be",
-        "on-secondary-container": "#476f00",
-        "surface-alt": "#F6F7F3",
-        "error-container": "#ffdad6",
-        "secondary": "#436900",
-        "surface-dim": "#d4dcd7",
-        "tertiary-fixed": "#dbe5de",
-        "on-surface": "#161d1a",
-        "surface-bright": "#f4fbf6",
-        "on-primary": "#ffffff",
-        "inverse-primary": "#a3d0be",
-        "on-tertiary-fixed": "#141d19",
-        "on-secondary-fixed": "#112000",
-        "on-error-container": "#93000a",
-        "on-tertiary-fixed-variant": "#3f4944",
-        "text-muted": "#69736D",
-        "secondary-container": "#acf83b",
-        "text-primary": "#252C29",
-        "on-background": "#161d1a",
-        "surface-tint": "#3c6658",
-        "background": "#f4fbf6",
-        "on-tertiary-container": "#89948d",
-        "on-primary-fixed": "#002118",
-        "surface-container-low": "#eef5f0",
-        "tertiary-fixed-dim": "#bfc9c2",
-        "surface-container-highest": "#dde4df",
-        "secondary-fixed-dim": "#92db17",
-        "on-primary-fixed-variant": "#244e41",
-        "secondary-fixed": "#acf83b",
-        "tertiary": "#0f1813",
-        "on-primary-container": "#6f9a8a",
-        "on-tertiary": "#ffffff",
-        "brand-deep-green": "#013125",
-        "on-error": "#ffffff",
-        "error": "#ba1a1a"
-      },
-      "borderRadius": {
-        "DEFAULT": "0.25rem",
-        "lg": "0.5rem",
-        "xl": "0.75rem",
-        "full": "9999px"
-      },
-      "spacing": {
-        "space-lg": "1.5rem",
-        "margin": "1.25rem",
-        "margin-tablet": "2.5rem",
-        "gutter-desktop": "2rem",
-        "space-3xl": "6rem",
-        "space-2xl": "4rem",
-        "space-sm": "0.5rem",
-        "space-md": "1rem",
-        "margin-desktop": "4rem",
-        "space-xs": "0.25rem",
-        "gutter": "1.5rem",
-        "space-xl": "2.5rem"
-      },
-      "fontFamily": {
-        "headline-md": ["Manrope"],
-        "display-hero": ["Manrope"],
-        "body-md": ["Manrope"],
-        "display-hero-mobile": ["Manrope"],
-        "caption": ["Manrope"],
-        "label-step": ["Manrope"],
-        "headline-sm": ["Manrope"],
-        "body-lg": ["Manrope"],
-        "headline-lg-mobile": ["Manrope"],
-        "headline-lg": ["Manrope"],
-        "eyebrow": ["Manrope"],
-        "body-sm": ["Manrope"],
-        "label-action": ["Manrope"]
-      },
-      "fontSize": {
-        "headline-md": ["1.75rem", {"lineHeight": "1.3", "letterSpacing": "-0.015em", "fontWeight": "700"}],
-        "display-hero": ["3.75rem", {"lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800"}],
-        "body-md": ["1rem", {"lineHeight": "1.55", "letterSpacing": "0", "fontWeight": "400"}],
-        "display-hero-mobile": ["2.25rem", {"lineHeight": "1.15", "letterSpacing": "-0.02em", "fontWeight": "800"}],
-        "caption": ["0.75rem", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}],
-        "label-step": ["1rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
-        "headline-sm": ["1.25rem", {"lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600"}],
-        "body-lg": ["1.125rem", {"lineHeight": "1.6", "letterSpacing": "-0.005em", "fontWeight": "400"}],
-        "headline-lg-mobile": ["1.75rem", {"lineHeight": "1.25", "letterSpacing": "-0.015em", "fontWeight": "700"}],
-        "headline-lg": ["2.5rem", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-        "eyebrow": ["0.75rem", {"lineHeight": "1.3", "letterSpacing": "0.12em", "fontWeight": "700"}],
-        "body-sm": ["0.875rem", {"lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400"}],
-        "label-action": ["0.9375rem", {"lineHeight": "1", "letterSpacing": "0.01em", "fontWeight": "600"}]
-      }
-    }
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}
+</style><style id="ws-plain-css">
+/* WhiteStores normal CSS */
+
+
+
+*,:after,:before {
+  box-sizing: border-box;
+  border: 0 solid #e5e7eb;
+}
+
+
+:host,html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+  tab-size: 4;
+  font-family: ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  line-height: inherit;
+}
+
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+
+h1,h2,h3,h4,h5,h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+b,strong {
+  font-weight: bolder;
+}
+
+code,kbd,pre,samp {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+
+small {
+  font-size: 80%;
+}
+
+sub,sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -.25em;
+}
+
+sup {
+  top: -.5em;
+}
+
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+
+button,input,optgroup,select,textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+button,select {
+  text-transform: none;
+}
+
+button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+
+:-moz-focusring {
+  outline: auto;
+}
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+progress {
+  vertical-align: baseline;
+}
+
+::-webkit-inner-spin-button,::-webkit-outer-spin-button {
+  height: auto;
+}
+
+[type=search] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+
+summary {
+  display: list-item;
+}
+
+blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+}
+
+fieldset,legend {
+  padding: 0;
+}
+
+menu,ol,ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+dialog {
+  padding: 0;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input::-moz-placeholder,textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+
+input::placeholder,textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+
+[role=button],button {
+  cursor: pointer;
+}
+
+:disabled {
+  cursor: default;
+}
+
+audio,canvas,embed,iframe,img,object,svg,video {
+  display: block;
+  vertical-align: middle;
+}
+
+img,video {
+  max-width: 100%;
+  height: auto;
+}
+
+[hidden]:where(:not([hidden=until-found])) {
+  display: none;
+}
+
+@keyframes pulse{50%{opacity:.5}}
+
+.ui-1 {
+  background-color: rgb(244 251 246/1);
+  font-family: Manrope;
+  color: rgb(22 29 26/1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ui-2 {
+  display: flex;
+  align-items: center;
+  border-radius: .25rem;
+}
+
+.ui-2:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.ui-2:focus-visible {
+  box-shadow: 0 0 0 0px #fff, 0 0 0 calc(2px + 0px) rgb(166 241 52/1),0 0 #0000;
+}
+.ui-3 {
+  position: relative;
+  padding-top: .5rem;
+  padding-bottom: .5rem;
+}
+
+.ws-nav-col-right-style {
+  display: none;
+}
+
+.ui-5 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.ui-6 {
+  min-height: calc(100vh - 80px);
+  width: 100%;
+  background-color: rgb(244 251 246/1);
+  padding-top: 5rem;
+}
+
+.ui-7 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+}
+
+.ws-hero-style {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: rgb(255 255 255/1);
+  color: rgb(255 255 255/1);
+}
+
+.ws-hero-ambient-glow-style {
+  pointer-events: none;
+}
+
+.ws-hero-content-style {
+  position: relative;
+  z-index: 10;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  width: 100%;
+  max-width: 1280px;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  text-align: center;
+}
+
+.ui-11 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  width: 100%;
+  max-width: 1280px;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
+  text-align: center;
+}
+
+.ws-hero-title-style {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+  font-family: Manrope;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  color: rgb(255 255 255/1);
+}
+
+.ui-13 {
+  color: rgb(166 241 52/1);
+}
+
+.ui-14 {
+  margin-top: .25rem;
+  margin-bottom: .25rem;
+  height: .25rem;
+  width: 3rem;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+}
+
+.ws-hero-desc-wrap-style {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 820px;
+  flex-direction: column;
+  gap: .625rem;
+}
+
+.ws-hero-desc-style {
+  margin-left: auto;
+  margin-right: auto;
+  font-family: Manrope;
+  font-size: 1.125rem;
+  line-height: 1.625;
+  letter-spacing: -.005em;
+  font-weight: 400;
+  color: hsla(0,0%,100%,.85);
+}
+
+.ws-hero-actions-style {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding-top: .5rem;
+}
+
+.ws-hero-btn-primary-style {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: 9999px;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  padding-top: .875rem;
+  padding-bottom: .875rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 0 #0000,0 0 #0000,0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.ws-what-we-do-section-style {
+  position: relative;
+  overflow: hidden;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.ws-wwd-container-style {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 1280px;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.ui-21 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 64rem;
+  flex-direction: column;
+  align-items: center;
+  gap: .5rem;
+  text-align: center;
+}
+
+.ws-home-section-title-style {
+  font-family: Manrope;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-23 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 680px;
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.625;
+  color: rgb(105 115 109/1);
+}
+
+.ui-23>:not([hidden])~:not([hidden]) {
+  margin-top: calc(.25rem*(1 - 0));
+  margin-bottom: calc(.25rem*0);
+}
+
+.ui-24 {
+  display: grid;
+  grid-template-columns: repeat(1,minmax(0,1fr));
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.ws-wwd-card-style {
+  position: relative;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: 1rem;
+  text-decoration-line: none;
+}
+
+.ui-26 {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.ui-27 {
+  position: relative;
+  height: 155px;
+  width: 100%;
+  overflow: hidden;
+  border-radius: .5rem;
+  background-color: rgb(246 247 243/1);
+}
+
+.ws-wwd-img-style {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center;
+  object-position: center;
+}
+
+.ui-29 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: .125rem;
+}
+
+.ui-30 {
+  display: flex;
+  height: 2.25rem;
+  width: 2.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: .5rem;
+  background-color: rgb(246 247 243/1);
+  color: rgb(1 49 37/1);
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.hover-group:hover .ui-30 {
+  background-color: rgb(166 241 52/1);
+}
+.ui-31 {
+  font-size: 20px;
+}
+
+.ui-32 {
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  color: rgb(105 115 109/1);
+}
+
+.ui-33 {
+  display: flex;
+  flex-direction: column;
+  gap: .375rem;
+}
+
+.ui-34 {
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.375;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-35 {
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.625;
+  color: rgb(105 115 109/1);
+}
+
+.ui-36 {
+  margin-top: .75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top-width: 1px;
+  border-color: rgb(233 236 232/1);
+  padding-top: .75rem;
+}
+
+.ui-37 {
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.hover-group:hover .ui-37 {
+  color: rgb(67 105 0/1);
+}
+.ws-wwd-corner-arrow-style {
+  display: flex;
+  height: 1.75rem;
+  width: 1.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: rgb(246 247 243/1);
+  color: rgb(1 49 37/1);
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.hover-group:hover .ws-wwd-corner-arrow-style {
+  background-color: rgb(166 241 52/1);
+}
+.ui-39 {
+  font-size: 14px;
+}
+
+.ws-wwd-img-style-40 {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center 68%;
+  object-position: center 68%;
+}
+
+.ws-wwd-img-style-41 {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center 58%;
+  object-position: center 58%;
+}
+
+.ui-42 {
+  background-color: rgb(246 247 243/1);
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.ui-43 {
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  max-width: 1280px;
+  grid-template-columns: repeat(1,minmax(0,1fr));
+  align-items: center;
+  gap: 4rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.ui-44 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ui-45 {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.ui-46 {
+  font-family: Manrope;
+  font-size: 2.5rem;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-47 {
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: rgb(105 115 109/1);
+}
+
+.ui-47>:not([hidden])~:not([hidden]) {
+  margin-top: calc(.5rem*(1 - 0));
+  margin-bottom: calc(.5rem*0);
+}
+
+.ui-48 {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding-top: .25rem;
+}
+
+.ui-49 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-radius: .5rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: 1rem;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+}
+
+.ui-50 {
+  display: flex;
+  height: 2rem;
+  width: 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: .5rem;
+  background-color: rgb(246 247 243/1);
+  color: rgb(1 49 37/1);
+}
+
+.ui-51 {
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  font-weight: 600;
+  color: rgb(37 44 41/1);
+}
+
+.ui-52 {
+  margin-top: .25rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  border-radius: .5rem;
+  background-color: rgb(1 49 37/1);
+  padding: 1rem;
+  color: rgb(255 255 255/1);
+}
+
+.ui-53 {
+  font-size: 24px;
+  color: rgb(166 241 52/1);
+}
+
+.ui-54 {
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+  font-weight: 700;
+  color: rgb(255 255 255/1);
+}
+
+.ui-55 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 1rem;
+}
+
+
+.ui-56>:not([hidden])~:not([hidden]) {
+  margin-top: calc(1rem*(1 - 0));
+  margin-bottom: calc(1rem*0);
+}
+
+.ui-57 {
+  aspect-ratio: 4/5;
+  overflow: hidden;
+  border-radius: .75rem;
+  background-color: rgb(244 251 246/1);
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+}
+
+.ui-58 {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+.ui-59 {
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: 1.5rem;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+}
+
+.ui-60 {
+  margin-bottom: .25rem;
+  display: block;
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.4;
+  letter-spacing: .05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgb(67 105 0/1);
+}
+
+.ui-61 {
+  font-family: Manrope;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(37 44 41/1);
+}
+
+.ui-62 {
+  padding-top: 2.5rem;
+}
+
+.ui-62>:not([hidden])~:not([hidden]) {
+  margin-top: calc(1rem*(1 - 0));
+  margin-bottom: calc(1rem*0);
+}
+
+.ui-63 {
+  border-radius: .75rem;
+  background-color: rgb(1 49 37/1);
+  padding: 1.5rem;
+  color: rgb(255 255 255/1);
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+}
+
+.ui-64 {
+  margin-bottom: .25rem;
+  display: block;
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.4;
+  letter-spacing: .05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgb(166 241 52/1);
+}
+
+.ui-65 {
+  font-family: Manrope;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  color: rgb(255 255 255/1);
+}
+
+.ui-66 {
+  background-color: rgb(244 251 246/1);
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.ui-67 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 1280px;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.5rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  text-align: center;
+}
+
+.ui-68 {
+  display: flex;
+  max-width: 64rem;
+  flex-direction: column;
+  align-items: center;
+  gap: .25rem;
+}
+
+.ws-home-section-title-style-69 {
+  font-family: Manrope;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-70 {
+  margin-top: .25rem;
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: rgb(105 115 109/1);
+}
+
+.ws-logo-showcase-style {
+  margin-top: .25rem;
+  margin-bottom: .25rem;
+}
+
+.ui-72 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 36rem;
+  text-align: center;
+}
+
+.ui-73 {
+  font-family: Manrope;
+  letter-spacing: 0;
+  font-weight: 400;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: rgb(105 115 109/1);
+}
+
+.ws-feature-cards-section-style {
+  border-bottom-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(244 251 246/1);
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.ws-feature-cards-shell-style {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.ws-feature-card-style {
+  position: relative;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: 1.25rem;
+}
+
+.ui-77 {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+}
+
+.ws-card-header-style {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: space-between;
+  gap: .625rem;
+}
+
+.ui-79 {
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: .5rem;
+  background-color: rgb(246 247 243/1);
+  color: rgb(1 49 37/1);
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.hover-group:hover .ui-79 {
+  background-color: rgb(166 241 52/1);
+}
+.ui-80 {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.ws-card-badge-style {
+  font-size: .6875rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: rgb(1 49 37/1);
+}
+
+.ws-card-body-style {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  padding-top: .25rem;
+}
+
+.ws-card-heading-style {
+  margin-bottom: .375rem;
+  display: flex;
+  min-height: 1.75rem;
+  align-items: flex-start;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ws-card-desc-style {
+  font-size: .75rem;
+  line-height: 1.625;
+  font-weight: 400;
+  color: rgb(105 115 109/1);
+}
+
+.ui-85 {
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: .5rem;
+  background-color: rgb(246 247 243/1);
+  color: rgb(1 49 37/1);
+}
+
+.ws-card-heading-style-86 {
+  margin-bottom: .375rem;
+  display: flex;
+  align-items: flex-start;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ws-comparison-section-style {
+  position: relative;
+  overflow: hidden;
+  background-color: rgb(246 247 243/1);
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.ui-88 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 64rem;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.ws-home-section-title-style-89 {
+  margin-bottom: .75rem;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-90 {
+  color: rgb(67 105 0/1);
+}
+
+.ui-91 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: .75rem;
+  margin-bottom: .75rem;
+  height: .25rem;
+  width: 3rem;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+}
+
+.ui-92 {
+  max-width: 48rem;
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.625;
+  font-weight: 400;
+  color: rgb(105 115 109/1);
+}
+
+.ui-93 {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(1,minmax(0,1fr));
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.ws-comparison-card-style {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(37 44 41/1);
+  background-color: rgb(37 44 41/1);
+  padding: 1.25rem;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.ws-editorial-label-style {
+  margin-bottom: .75rem;
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: .5rem;
+}
+
+.ui-96 {
+  height: .375rem;
+  width: .375rem;
+  border-radius: 9999px;
+  background-color: hsla(0,0%,100%,.5);
+}
+
+.ui-97 {
+  font-size: .7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: hsla(0,0%,100%,.7);
+}
+
+.ws-comparison-heading-dark-style {
+  margin-bottom: .25rem;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -.025em;
+}
+
+.ui-99 {
+  margin-bottom: .75rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -.025em;
+  color: hsla(0,0%,100%,.85);
+}
+
+.ui-100 {
+  font-size: .75rem;
+  line-height: 1.625;
+  color: hsla(0,0%,100%,.75);
+}
+
+.ui-100>:not([hidden])~:not([hidden]) {
+  margin-top: calc(.625rem*(1 - 0));
+  margin-bottom: calc(.625rem*0);
+}
+
+.ui-101 {
+  display: flex;
+  align-items: flex-start;
+  gap: .625rem;
+}
+
+.ui-102 {
+  margin-top: .125rem;
+  flex-shrink: 0;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: hsla(0,0%,100%,.45);
+}
+
+.ui-103 {
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top-width: 1px;
+  border-color: hsla(0,0%,100%,.15);
+  padding-top: .75rem;
+  font-size: .7rem;
+  color: hsla(0,0%,100%,.6);
+}
+
+.ui-104 {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  color: hsla(0,0%,100%,.4);
+}
+
+.ws-comparison-card-style-105 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  border-radius: .75rem;
+  border-width: 2px;
+  border-color: rgb(67 105 0/1);
+  background-color: rgb(255 255 255/1);
+  padding: 1.25rem;
+  box-shadow: 0 0 #0000,0 0 #0000,0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.ws-comparison-card-style-105:hover {
+  box-shadow: 0 0 #0000,0 0 #0000,0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);
+}
+.ui-106 {
+  height: .375rem;
+  width: .375rem;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+}
+
+.ui-107 {
+  font-size: .7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: rgb(1 49 37/1);
+}
+
+.ws-comparison-heading-white-style {
+  margin-bottom: .25rem;
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -.025em;
+}
+
+.ui-109 {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  color: rgb(67 105 0/1);
+}
+
+.ui-110 {
+  margin-bottom: .75rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-111 {
+  font-size: .75rem;
+  line-height: 1.625;
+  color: rgb(37 44 41/1);
+}
+
+.ui-111>:not([hidden])~:not([hidden]) {
+  margin-top: calc(.625rem*(1 - 0));
+  margin-bottom: calc(.625rem*0);
+}
+
+.ui-112 {
+  margin-top: .125rem;
+  flex-shrink: 0;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  color: rgb(67 105 0/1);
+}
+
+.ui-113 {
+  font-weight: 500;
+  color: rgb(1 49 37/1);
+}
+
+.ui-114 {
+  margin-top: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top-width: 1px;
+  border-color: rgba(67,105,0,.3);
+  padding-top: .75rem;
+  font-size: .7rem;
+  font-weight: 600;
+  color: rgb(67 105 0/1);
+}
+
+.ui-115 {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  color: rgb(67 105 0/1);
+}
+
+.ui-116 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top-width: 1px;
+  border-color: rgb(233 236 232/1);
+  padding-top: 1rem;
+  text-align: center;
+}
+
+.ui-117 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-118 {
+  margin-top: .125rem;
+  font-size: .75rem;
+  line-height: 1rem;
+  color: rgb(105 115 109/1);
+}
+
+.ui-119 {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: .625rem;
+  padding-bottom: .625rem;
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: .025em;
+  color: rgb(1 49 37/1);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.ui-119:hover {
+  background-color: rgb(149 220 43/1);
+  transform: translate(0,0) rotate(0) skewX(0) skewY(0) scaleX(1.02) scaleY(1.02);
+}
+.ui-120 {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.ui-121 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 1280px;
+  flex-direction: column;
+  gap: 4rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.ui-122 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ui-123 {
+  display: flex;
+  max-width: 36rem;
+  flex-direction: column;
+  gap: .25rem;
+}
+
+.ui-124 {
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.4;
+  letter-spacing: .02em;
+  font-weight: 500;
+  color: rgb(105 115 109/1);
+}
+
+.ui-125 {
+  display: grid;
+  grid-template-columns: repeat(1,minmax(0,1fr));
+  gap: 1.5rem;
+}
+
+.ui-126 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ui-126:hover {
+  box-shadow: 0 0 #0000,0 0 #0000,0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);
+}
+.ui-127 {
+  height: 12rem;
+  overflow: hidden;
+  background-color: rgb(244 251 246/1);
+}
+
+.ui-128 {
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .5s;
+}
+
+.hover-group:hover .ui-128 {
+  transform: translate(0,0) rotate(0) skewX(0) skewY(0) scaleX(1.05) scaleY(1.05);
+}
+.ui-129 {
+  display: flex;
+  flex: 1 1 0%;
+  flex-direction: column;
+  gap: .25rem;
+  padding: 1.5rem;
+}
+
+.ui-130 {
+  margin-bottom: .25rem;
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  color: rgb(67 105 0/1);
+}
+
+.ui-131 {
+  font-size: 18px;
+}
+
+.ui-132 {
+  font-family: Manrope;
+  font-size: .75rem;
+  line-height: 1.4;
+  letter-spacing: .05em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ui-133 {
+  font-family: Manrope;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  letter-spacing: -.01em;
+  font-weight: 600;
+  color: rgb(1 49 37/1);
+}
+
+.ui-134 {
+  font-family: Manrope;
+  letter-spacing: 0;
+  font-weight: 400;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: rgb(105 115 109/1);
+}
+
+.ui-135 {
+  margin-top: .25rem;
+  font-family: Manrope;
+  letter-spacing: 0;
+  font-weight: 400;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: rgb(105 115 109/1);
+}
+
+.ui-136 {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  text-decoration-line: none;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ui-136:hover {
+  box-shadow: 0 0 #0000,0 0 #0000,0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);
+}
+.ui-137 {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  background-image: linear-gradient(to bottom right,#fff ,#f6f7f3 );
+  padding: 2.5rem;
+}
+
+.ui-138 {
+  margin-top: .25rem;
+  max-width: 36rem;
+  font-family: Manrope;
+  font-size: 1rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  font-weight: 400;
+  color: rgb(105 115 109/1);
+}
+
+.ui-139 {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+}
+
+.ui-140 {
+  font-family: Manrope;
+  letter-spacing: 0;
+  font-weight: 600;
+  font-size: .875rem;
+  line-height: 1.5;
+  color: rgb(1 49 37/1);
+}
+
+.ws-wwd-corner-arrow-style-141 {
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+  color: rgb(37 44 41/1);
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ws-wwd-corner-arrow-style-141:hover {
+  background-color: rgb(149 220 43/1);
+}
+.ws-brand-family-section-style {
+  position: relative;
+  overflow: hidden;
+  border-bottom-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.ui-143 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2rem;
+  max-width: 64rem;
+  text-align: center;
+}
+
+.ui-144 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 42rem;
+  font-size: .875rem;
+  line-height: 1.625;
+  color: rgb(65 72 69/1);
+}
+
+.ws-brand-family-grid-style {
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  width: 100%;
+  max-width: 1020px;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+}
+
+.ws-brand-card-style {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.ws-brand-logo-img-style {
+  height: auto;
+  max-height: 64px;
+  width: auto;
+  max-width: 88%;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  -o-object-fit: contain;
+  object-fit: contain;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.ws-unified-commerce-section-style {
+  position: relative;
+  overflow: hidden;
+  border-bottom-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+}
+
+.ui-149 {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1280px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.ui-150 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: .5rem;
+  max-width: 64rem;
+  text-align: center;
+}
+
+.ws-home-section-title-style-151 {
+  margin-bottom: .25rem;
+  font-weight: 800;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ui-152 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 36rem;
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgb(65 72 69/1);
+}
+
+.ui-153 {
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+  display: none;
+  width: 100%;
+  max-width: 1240px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  padding-top: .5rem;
+  padding-bottom: .5rem;
+}
+
+.ui-154 {
+  margin-left: auto;
+  margin-right: auto;
+  height: auto;
+  width: 100%;
+  max-width: 1200px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  overflow: visible;
+}
+
+.ui-155 {
+  position: absolute;
+  left: 72.5%;
+  top: 50%;
+  z-index: 10;
+  width: 26.5%;
+  max-width: 335px;
+  transform: translate(0,-50%) rotate(0) skewX(0) skewY(0) scaleX(1) scaleY(1);
+}
+
+.ui-156 {
+  display: flex;
+  flex-direction: column;
+  gap: .375rem;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: .625rem;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ui-156:hover {
+  box-shadow: 0 0 #0000,0 0 #0000,0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+}
+.ui-157 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom-width: 1px;
+  border-color: rgb(240 242 238/1);
+  padding-bottom: .25rem;
+}
+
+.ui-158 {
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 800;
+  color: rgb(1 49 37/1);
+}
+
+.ui-159 {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  border-radius: 9999px;
+  border-width: 1px;
+  border-color: rgb(209 231 221/1);
+  background-color: rgb(244 251 246/1);
+  padding-left: .5rem;
+  padding-right: .5rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  font-size: 9px;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-160 {
+  height: .375rem;
+  width: .375rem;
+  animation: pulse 2s cubic-bezier(.4,0,.6,1) infinite;
+  border-radius: 9999px;
+  background-color: rgb(130 214 22/1);
+}
+
+.ui-161 {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .25rem;
+}
+
+.ui-162 {
+  display: flex;
+  flex-direction: column;
+  border-radius: .5rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(248 250 247/1);
+  padding: .25rem;
+  text-align: left;
+}
+
+.ui-163 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 8.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgb(105 115 109/1);
+}
+
+.ui-164 {
+  margin-top: .125rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: .125rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-165 {
+  font-size: 11px;
+  color: rgb(42 157 143/1);
+}
+
+.ui-166 {
+  font-size: 11px;
+  color: rgb(22 91 83/1);
+}
+
+.ui-167 {
+  font-size: 11px;
+  color: rgb(226 125 96/1);
+}
+
+.ui-168 {
+  font-size: 11px;
+  color: rgb(1 49 37/1);
+}
+
+.ui-169 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  border-top-width: 1px;
+  border-color: rgb(240 242 238/1);
+  padding-top: .25rem;
+}
+
+.ui-170 {
+  display: grid;
+  flex: 1 1 0%;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: .25rem;
+}
+
+.ui-171 {
+  border-radius: .25rem;
+  background-color: rgb(232 245 241/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(22 91 83/1);
+}
+
+.ui-172 {
+  border-radius: .25rem;
+  background-color: rgb(251 235 231/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(226 125 96/1);
+}
+
+.ui-173 {
+  border-radius: .25rem;
+  background-color: rgb(1 49 37/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(166 241 52/1);
+}
+
+.ui-174 {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  font-size: 9.5px;
+}
+
+.ui-175 {
+  display: none;
+  font-weight: 500;
+  color: rgb(105 115 109/1);
+}
+
+.ui-176 {
+  border-radius: .25rem;
+  background-color: rgba(166,241,52,.3);
+  padding-left: .375rem;
+  padding-right: .375rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  font-size: 9.5px;
+  font-weight: 800;
+  color: rgb(1 49 37/1);
+}
+
+.ui-177 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: .25rem;
+  max-width: 360px;
+  border-radius: 9999px;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(248 250 247/1);
+  padding-left: .75rem;
+  padding-right: .75rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 9.5px;
+  line-height: 1.25;
+  color: rgb(105 115 109/1);
+  opacity: .9;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.ui-178 {
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-179 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.ui-180 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.ui-181 {
+  margin-left: auto;
+  margin-right: auto;
+  height: auto;
+  width: 100%;
+  max-width: 350px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  overflow: visible;
+}
+
+.ui-182 {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: .25rem;
+  max-width: 320px;
+  border-radius: 9999px;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(248 250 247/1);
+  padding-left: .75rem;
+  padding-right: .75rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 9.5px;
+  line-height: 1.25;
+  color: rgb(105 115 109/1);
+  opacity: .9;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .3s;
+}
+
+.ui-183 {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 350px;
+}
+
+.ui-184 {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  border-radius: .75rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding: .75rem;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+}
+
+.ui-185 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom-width: 1px;
+  border-color: rgb(240 242 238/1);
+  padding-bottom: .375rem;
+}
+
+.ui-186 {
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 800;
+  color: rgb(1 49 37/1);
+}
+
+.ui-187 {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  border-radius: 9999px;
+  border-width: 1px;
+  border-color: rgb(209 231 221/1);
+  background-color: rgb(244 251 246/1);
+  padding-left: .5rem;
+  padding-right: .5rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  font-size: 9px;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-188 {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: .25rem;
+}
+
+.ui-189 {
+  display: flex;
+  flex-direction: column;
+  border-radius: .5rem;
+  border-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(248 250 247/1);
+  padding: .25rem;
+  text-align: center;
+}
+
+.ui-190 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: rgb(105 115 109/1);
+}
+
+.ui-191 {
+  margin-top: .125rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .125rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: rgb(1 49 37/1);
+}
+
+.ui-192 {
+  border-radius: .25rem;
+  background-color: rgb(232 245 241/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(22 91 83/1);
+}
+
+.ui-193 {
+  border-radius: .25rem;
+  background-color: rgb(251 235 231/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(226 125 96/1);
+}
+
+.ui-194 {
+  border-radius: .25rem;
+  background-color: rgb(1 49 37/1);
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  text-align: center;
+  font-size: 8.5px;
+  font-weight: 800;
+  color: rgb(166 241 52/1);
+}
+
+.ui-195 {
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  font-size: 9.5px;
+}
+
+.ui-196 {
+  border-radius: .25rem;
+  background-color: rgba(166,241,52,.3);
+  padding-left: .375rem;
+  padding-right: .375rem;
+  padding-top: .125rem;
+  padding-bottom: .125rem;
+  font-size: 9.5px;
+  font-weight: 800;
+  color: rgb(1 49 37/1);
+}
+
+.ws-final-cta-section-style {
+  position: relative;
+  border-top-width: 1px;
+  border-color: rgb(233 236 232/1);
+  background-color: rgb(255 255 255/1);
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.ui-198 {
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  max-width: 1280px;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  text-align: center;
+}
+
+.ui-199 {
+  margin-left: auto;
+  margin-right: auto;
+  height: .125rem;
+  width: 2.5rem;
+  border-radius: 9999px;
+  background-color: rgb(166 241 52/1);
+}
+
+.ui-200 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding-top: .5rem;
+}
+
+.ws-hero-btn-primary-style-201 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: 9999px;
+  padding-left: 1.75rem;
+  padding-right: 1.75rem;
+  padding-top: .75rem;
+  padding-bottom: .75rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 0 #0000,0 0 #0000,0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.ui-202 {
+  font-size: 18px;
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.hover-group:hover .ui-202 {
+  transform: translate(0.25rem,0) rotate(0) skewX(0) skewY(0) scaleX(1) scaleY(1);
+}
+.ws-hero-btn-secondary-style {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: 9999px;
+  padding-left: 1.75rem;
+  padding-right: 1.75rem;
+  padding-top: .75rem;
+  padding-bottom: .75rem;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+  box-shadow: 0 0 #0000,0 0 #0000,0 1px 2px 0 rgba(0,0,0,.05);
+  transition-property: all;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .2s;
+}
+
+.ui-204 {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.ui-205 {
+  margin-bottom: .125rem;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: rgb(105 115 109/1);
+}
+
+.ui-206 {
+  white-space: nowrap;
+  font-size: .875rem;
+  line-height: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  color: rgb(1 49 37/1);
+}
+
+.ws-footer-style {
+  width: 100%;
+  border-top-width: 1px;
+  border-color: hsla(0,0%,100%,.15);
+  background-color: rgb(1 40 30/1);
+  color: rgb(255 255 255/1);
+}
+
+.ws-footer-grid-style {
+  display: grid;
+  grid-template-columns: repeat(1,minmax(0,1fr));
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.ui-209 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .5rem;
+}
+
+.ui-210 {
+  display: inline-block;
+  border-radius: .25rem;
+}
+
+.ui-210:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.ui-210:focus-visible {
+  box-shadow: 0 0 0 0px #fff, 0 0 0 calc(2px + 0px) rgb(166 241 52/1),0 0 #0000;
+}
+.ws-footer-logo-style {
+  display: block;
+  height: 2.75rem;
+  width: auto;
+  -o-object-fit: contain;
+  object-fit: contain;
+}
+
+.ws-footer-lime-style {
+  font-size: .875rem;
+  line-height: 1.375;
+  font-weight: 700;
+  color: rgb(166 241 52/1);
+}
+
+.ui-213 {
+  max-width: 24rem;
+  font-size: .75rem;
+  line-height: 1.625;
+  color: hsla(0,0%,100%,.7);
+}
+
+.ui-214 {
+  padding-top: .25rem;
+}
+
+.ui-215 {
+  display: inline-block;
+  border-radius: 9999px;
+  background-color: hsla(0,0%,100%,.1);
+  padding-left: .75rem;
+  padding-right: .75rem;
+  padding-top: .25rem;
+  padding-bottom: .25rem;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .025em;
+  color: hsla(0,0%,100%,.8);
+}
+
+.ws-footer-explore-style {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .625rem;
+}
+
+.ws-footer-lime-style-217 {
+  font-size: .75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: rgb(166 241 52/1);
+}
+
+.ui-218 {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  font-size: .75rem;
+  line-height: 1rem;
+  color: hsla(0,0%,100%,.75);
+}
+
+.ui-219 {
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ui-219:hover {
+  color: rgb(166 241 52/1);
+}
+.ui-220 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .625rem;
+}
+
+.ui-221 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .625rem;
+}
+
+.ui-222 {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: .625rem;
+  font-size: .75rem;
+  line-height: 1rem;
+  color: hsla(0,0%,100%,.75);
+}
+
+.ui-223 {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.ws-footer-lime-style-224 {
+  flex-shrink: 0;
+  font-size: 16px;
+  color: rgb(166 241 52/1);
+}
+
+.ui-225 {
+  white-space: nowrap;
+  transition-property: color,background-color,border-color,text-decoration-color,fill,stroke;
+  transition-timing-function: cubic-bezier(.4,0,.2,1);
+  transition-duration: .15s;
+}
+
+.ui-225:hover {
+  color: rgb(166 241 52/1);
+}
+.ui-226 {
+  padding-top: .25rem;
+  font-size: .75rem;
+  line-height: 1.625;
+  color: hsla(0,0%,100%,.75);
+}
+
+.ui-227 {
+  padding-bottom: 0;
+  padding-top: .875rem;
+  text-align: center;
+}
+
+.ui-228 {
+  font-size: .75rem;
+  line-height: 1rem;
+  color: hsla(0,0%,100%,.6);
+}
+
+
+.ui-229:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+.ui-230 {
+  font-size: 24px;
+}
+
+@media (min-width:640px) {
+  .ws-hero-content-style {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
   }
-}</script><style>
+
+  .ui-11 {
+    gap: 1rem;
+  }
+
+  .ws-hero-actions-style {
+    width: auto;
+    flex-direction: row;
+    gap: 1rem;
+    padding-top: 1rem;
+  }
+
+  .ws-what-we-do-section-style {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .ws-wwd-container-style {
+    gap: 1.75rem;
+  }
+
+  .ui-21 {
+    gap: .625rem;
+  }
+
+  .ui-23 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ws-wwd-card-style {
+    padding: 1.25rem;
+  }
+
+  .ui-27 {
+    height: 165px;
+  }
+
+  .ui-34 {
+    font-size: 1.0625rem;
+  }
+
+  .ui-35 {
+    font-size: .8125rem;
+  }
+
+  .ui-37 {
+    font-size: .8125rem;
+  }
+
+  .ws-feature-cards-section-style {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .ws-feature-card-style {
+    padding: 1.5rem;
+  }
+
+  .ws-card-desc-style {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ws-comparison-section-style {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .ui-92 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ws-comparison-card-style {
+    padding: 1.5rem;
+  }
+
+  .ws-comparison-heading-dark-style {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .ui-99 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .ui-100 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ws-comparison-card-style-105 {
+    padding: 1.5rem;
+  }
+
+  .ws-comparison-heading-white-style {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .ui-110 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .ui-111 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ui-116 {
+    flex-direction: row;
+    padding-top: 1.25rem;
+    text-align: left;
+  }
+
+  .ui-117 {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .ui-118 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ui-119 {
+    font-size: .875rem;
+    line-height: 1.25rem;
+  }
+
+  .ws-brand-family-section-style {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .ui-143 {
+    margin-bottom: 2.5rem;
+  }
+
+  .ui-144 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .ws-brand-family-grid-style {
+    gap: 1rem;
+  }
+
+  .ws-brand-logo-img-style {
+    max-height: 72px;
+  }
+
+  .ui-150 {
+    margin-bottom: .75rem;
+  }
+
+  .ui-152 {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  .ui-156 {
+    gap: .5rem;
+    padding: .75rem;
+  }
+
+  .ui-158 {
+    font-size: 13px;
+  }
+
+  .ui-159 {
+    font-size: 10px;
+  }
+
+  .ui-161 {
+    gap: .375rem;
+  }
+
+  .ui-162 {
+    padding: .375rem;
+  }
+
+  .ui-163 {
+    font-size: 9.5px;
+  }
+
+  .ui-164 {
+    gap: .25rem;
+    font-size: 11px;
+  }
+
+  .ui-165 {
+    font-size: 13px;
+  }
+
+  .ui-166 {
+    font-size: 13px;
+  }
+
+  .ui-167 {
+    font-size: 13px;
+  }
+
+  .ui-168 {
+    font-size: 13px;
+  }
+
+  .ui-171 {
+    font-size: 9.5px;
+  }
+
+  .ui-172 {
+    font-size: 9.5px;
+  }
+
+  .ui-173 {
+    font-size: 9.5px;
+  }
+
+  .ui-174 {
+    font-size: 10.5px;
+  }
+
+  .ui-175 {
+    display: inline;
+  }
+
+  .ui-176 {
+    font-size: 10.5px;
+  }
+
+  .ui-177 {
+    margin-top: .375rem;
+    font-size: 10.5px;
+  }
+
+  .ws-final-cta-section-style {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .ui-198 {
+    gap: 1.25rem;
+  }
+
+  .ui-200 {
+    width: auto;
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .ui-204 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .ws-footer-grid-style {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+}
+
+@media (min-width:768px) {
+  .ws-hero-content-style {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ws-wwd-container-style {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ui-24 {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+
+  .ui-43 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ui-67 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ws-feature-cards-shell-style {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ws-card-heading-style {
+    min-height: 3rem;
+  }
+
+  .ui-121 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ui-122 {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .ui-125 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .ui-136 {
+    grid-column: span 2/span 2;
+  }
+
+  .ui-149 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ui-198 {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .ui-205 {
+    font-size: .75rem;
+    line-height: 1rem;
+  }
+
+  .ui-206 {
+    font-size: 15px;
+  }
+
+  .ws-footer-logo-style {
+    height: 3rem;
+  }
+
+}
+
+@media (min-width:1024px) {
+  .ws-nav-col-right-style {
+    display: flex;
+  }
+
+  .ui-5 {
+    display: none;
+  }
+
+  .ws-hero-content-style {
+    padding-left: 4rem;
+    padding-right: 4rem;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .ws-what-we-do-section-style {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .ws-wwd-container-style {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ui-23 {
+    font-size: .9375rem;
+  }
+
+  .ui-24 {
+    gap: 1.5rem;
+  }
+
+  .ui-43 {
+    grid-template-columns: repeat(12,minmax(0,1fr));
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ui-44 {
+    grid-column: span 6/span 6;
+  }
+
+  .ui-55 {
+    grid-column: span 6/span 6;
+  }
+
+  .ui-67 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ws-feature-cards-shell-style {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ws-comparison-section-style {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .ui-92 {
+    font-size: .9375rem;
+  }
+
+  .ui-93 {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 1.5rem;
+  }
+
+  .ws-comparison-card-style {
+    padding: 1.75rem;
+  }
+
+  .ws-comparison-card-style-105 {
+    padding: 1.75rem;
+  }
+
+  .ui-121 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ui-125 {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+
+  .ui-136 {
+    grid-column: span 2/span 2;
+  }
+
+  .ws-brand-family-section-style {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .ui-143 {
+    margin-bottom: 3rem;
+  }
+
+  .ws-brand-family-grid-style {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .ws-brand-logo-img-style {
+    max-height: 76px;
+  }
+
+  .ui-149 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ui-150 {
+    margin-bottom: 1rem;
+  }
+
+  .ui-152 {
+    font-size: 13px;
+  }
+
+  .ui-153 {
+    display: block;
+  }
+
+  .ui-156 {
+    border-radius: 1rem;
+    padding: .875rem;
+  }
+
+  .ui-157 {
+    padding-bottom: .375rem;
+  }
+
+  .ui-179 {
+    display: none;
+  }
+
+  .ws-final-cta-section-style {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  .ui-198 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .ui-204 {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .ws-footer-grid-style {
+    grid-template-columns: repeat(12,minmax(0,1fr));
+  }
+
+  .ui-209 {
+    grid-column: span 4/span 4;
+  }
+
+  .ws-footer-explore-style {
+    grid-column: span 2/span 2;
+  }
+
+  .ui-220 {
+    grid-column: span 3/span 3;
+  }
+
+  .ui-221 {
+    grid-column: span 3/span 3;
+  }
+
+}
+
+#ws-segment-active-pill.pill-active,
+#ws-segment-active-pill-mobile.pill-active {
+  border-color: #A6F134;
+  background-color: #F4FBF6;
+}
+
+</style>
+<style>
+
 /* ==========================================================================
 
    WhiteStores Shared Stylesheet
@@ -747,7 +3552,7 @@ body.ws-menu-locked {
 
 .ws-hero-badge .ws-badge-dot,
 .ws-glass-pill .ws-badge-dot,
-.ws-glass-pill .animate-pulse {
+.ws-glass-pill .ui-160 {
   width: 0.5rem;
   height: 0.5rem;
   border-radius: 9999px;
@@ -1024,7 +3829,7 @@ body.ws-menu-locked {
 
 /* 1. Section Top & Bottom Vertical Padding (clamped from 32px mobile to 48px desktop) */
 
-.py-space-3xl,
+:is(.ui-42, .ui-66),
 
 .py-space-2xl,
 
@@ -1094,7 +3899,7 @@ body.ws-menu-locked {
 
 /* 3. Grid & Column Gaps */
 
-.gap-space-2xl {
+:is(.ui-43, .ui-121) {
 
   gap: clamp(1.25rem, 2vw, 1.75rem) !important; /* 20px - 28px down from 64px */
 
@@ -1110,7 +3915,7 @@ body.ws-menu-locked {
 
 
 
-.gap-space-xl {
+.ui-67 {
 
   gap: clamp(1.125rem, 1.8vw, 1.5rem) !important; /* 18px - 24px down from 40px */
 
@@ -1132,7 +3937,7 @@ body.ws-menu-locked {
 
 /* 4. Card Internal Padding (prevents bloated, overly tall cards) */
 
-.p-space-xl {
+.ui-137 {
 
   padding: clamp(1.25rem, 1.8vw, 1.625rem) !important; /* 20px - 26px instead of 40px */
 
@@ -1526,7 +4331,7 @@ body.ws-menu-locked {
 
 
 
-.group:hover .ws-dropdown-chevron,
+.hover-group:hover .ws-dropdown-chevron,
 
 .ws-solutions-btn[aria-expanded="true"] .ws-dropdown-chevron {
 
@@ -1562,8 +4367,8 @@ body.ws-menu-locked {
   z-index: 60;
 }
 
-.group:hover .ws-dropdown-wrapper,
-.group:focus-within .ws-dropdown-wrapper,
+.hover-group:hover .ws-dropdown-wrapper,
+.hover-group:focus-within .ws-dropdown-wrapper,
 .ws-dropdown-wrapper.is-open {
   opacity: 1;
   visibility: visible;
@@ -1703,7 +4508,7 @@ body.ws-menu-locked {
 
 /* Offset main content top padding across all templates uniformly */
 
-.pt-20 {
+.ui-6 {
 
   padding-top: var(--ws-nav-height, 68px) !important;
 
@@ -1711,7 +4516,7 @@ body.ws-menu-locked {
 
 
 
-main.pt-20,
+main.ui-6,
 
 main[class*="pt-20"] {
 
@@ -2116,6 +4921,12 @@ main[class*="pt-20"] {
     gap: clamp(1.25rem, 2vw, 2.25rem);
 
     align-items: start;
+
+  }
+
+  .ws-footer-grid > * {
+
+    grid-column: auto;
 
   }
 
@@ -2695,7 +5506,7 @@ a.ws-wwd-card:focus-visible {
 }
 
 .ws-wwd-card:hover .ws-wwd-corner-arrow .material-symbols-outlined,
-.group:hover .ws-wwd-corner-arrow .material-symbols-outlined {
+.hover-group:hover .ws-wwd-corner-arrow .material-symbols-outlined {
   transform: rotate(-45deg);
 }
 
@@ -3435,8 +6246,8 @@ a.ws-wwd-card:focus-visible {
 .ws-hero-title,
 .ws-hero h1,
 .ws-hero .ws-hero-title,
-.ws-hero h1.text-surface-canvas,
-.ws-hero .text-surface-canvas {
+.ws-hero h1:is(.ws-hero-style, .ws-hero-title-style, .ui-52, .ui-54, .ui-63, .ui-65),
+.ws-hero :is(.ws-hero-style, .ws-hero-title-style, .ui-52, .ui-54, .ui-63, .ui-65) {
   color: #013125 !important;
 }
 
@@ -3454,16 +6265,16 @@ a.ws-wwd-card:focus-visible {
 /* Accent spans inside headings: Rich brand secondary green (#436900) for readability on white */
 .ws-hero-title span:not(.ws-hero-care-flow),
 .ws-hero h1 span:not(.ws-hero-care-flow),
-.ws-hero-title .text-accent-lime,
-.ws-hero h1 .text-accent-lime,
-.ws-hero .text-accent-lime {
+.ws-hero-title :is(.ui-53, .ui-64),
+.ws-hero h1 :is(.ui-53, .ui-64),
+.ws-hero :is(.ui-53, .ui-64) {
   color: #436900 !important;
 }
 
 /* Descriptions: Readable dark charcoal */
 .ws-hero-desc,
 .ws-hero p.ws-hero-desc,
-.ws-hero p.text-white\/85,
+.ws-hero p:is(.ws-hero-desc-style, .ui-99),
 .ws-hero p {
   color: #414845 !important;
 }
@@ -3471,7 +6282,7 @@ a.ws-wwd-card:focus-visible {
 /* Subtext: Muted grey */
 .ws-hero-subtext,
 .ws-hero p.ws-hero-subtext,
-.ws-hero p.text-white\/70 {
+.ws-hero p:is(.ui-97, .ui-213) {
   color: #69736D !important;
 }
 
@@ -3520,7 +6331,7 @@ a.ws-wwd-card:focus-visible {
 .ws-hero-feature-pill span {
   color: #013125 !important;
 }
-.ws-hero-feature-pill span.rounded-full {
+.ws-hero-feature-pill span:is(.ui-14, .ws-hero-btn-primary-style, .ws-wwd-corner-arrow-style, .ui-91, .ui-96, .ui-106, .ui-119, .ws-wwd-corner-arrow-style-141, .ui-159, .ui-160, .ui-177, .ui-182, .ui-187, .ui-199, .ws-hero-btn-primary-style-201, .ws-hero-btn-secondary-style, .ui-215) {
   width: 5px !important;
   height: 5px !important;
   background-color: #A6F134 !important;
@@ -4500,8 +7311,8 @@ header .ws-hero-badge {
 }
 
 .ws-editorial-label-dark,
-.bg-brand-deep-green .ws-editorial-label,
-.bg-\[\#013125\] .ws-editorial-label,
+:is(.ui-52, .ui-63) .ws-editorial-label,
+:is(.ui-173, .ui-194) .ws-editorial-label,
 .ws-dark-section .ws-editorial-label {
   color: #A6F134 !important;
 }
@@ -5268,13 +8079,14 @@ header .ws-hero-badge {
   width: 100%;
   justify-content: space-between;
 }
+
 </style>
-</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="ws-navbar">
+</head><body class="ui-1"><header class="ws-navbar">
   <div class="ws-navbar-container">
     
     <!-- LEFT: Brand Logo (Original logo with lime-green mark and snowy-white text) -->
     <div class="ws-nav-col-left">
-      <a class="flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A6F134] rounded" data-path="home" href="index.html" title="WhiteStores Home">
+      <a class="ui-2" data-path="home" href="index.html" title="WhiteStores Home">
         <img alt="WhiteStores" class="ws-nav-logo" src="assets/whitestores-logo.png?v=ws-new-logo-2026"/>
       </a>
     </div>
@@ -5285,8 +8097,8 @@ header .ws-hero-badge {
       <a class="ws-nav-link is-active" data-path="home" href="index.html">Home</a>
       
       <!-- Solutions Dropdown (Pristine White, Unified Standard) -->
-      <div class="relative group py-2">
-        <button aria-expanded="false" aria-haspopup="true" class="ws-nav-link ws-solutions-btn " type="button">
+      <div class="ui-3 hover-group">
+        <button aria-expanded="false" aria-haspopup="true" class="ws-nav-link ws-solutions-btn" type="button">
           <span>Solutions</span>
           <span class="material-symbols-outlined ws-dropdown-chevron">expand_more</span>
         </button>
@@ -5294,13 +8106,13 @@ header .ws-hero-badge {
         <!-- Dropdown Card (White, Consistent Dimensions) -->
         <div class="ws-dropdown-wrapper">
           <div class="ws-dropdown-menu">
-            <a class="ws-dropdown-item group/item" data-path="commerce-operations" href="commerce-operations.html">
+            <a class="ws-dropdown-item" data-path="commerce-operations" href="commerce-operations.html">
               <span class="ws-dropdown-item-title">Commerce Operations</span>
               <span class="ws-dropdown-item-desc">FMCG fulfillment workflows</span>
-            </a>             <a class="ws-dropdown-item group/item" data-path="quick-kitchen" href="quick-kitchen.html">
+            </a>             <a class="ws-dropdown-item" data-path="quick-kitchen" href="quick-kitchen.html">
               <span class="ws-dropdown-item-title">Quick Kitchen</span>
               <span class="ws-dropdown-item-desc">Plug-and-play dark facilities</span>
-            </a>             <a class="ws-dropdown-item group/item" data-path="storage-and-distribution" href="storage-distribution.html">
+            </a>             <a class="ws-dropdown-item" data-path="storage-and-distribution" href="storage-distribution.html">
               <span class="ws-dropdown-item-title">Storage &amp; Distribution</span>
               <span class="ws-dropdown-item-desc">Ambient &amp; cold-chain spaces</span>
             </a>
@@ -5309,19 +8121,19 @@ header .ws-hero-badge {
       </div>
 
       <!-- Our Network -->
-      <a class="ws-nav-link " data-path="our-network" href="our-network.html">Our Network</a>
+      <a class="ws-nav-link" data-path="our-network" href="our-network.html">Our Network</a>
 
       <!-- About Us -->
-      <a class="ws-nav-link " data-path="about-us" href="about-us.html">About Us</a>
+      <a class="ws-nav-link" data-path="about-us" href="about-us.html">About Us</a>
     </nav>
 
     <!-- RIGHT: Partner With Us CTA Button (Desktop) -->
-    <div class="ws-nav-col-right hidden lg:flex">
+    <div class="ws-nav-col-right ws-nav-col-right-style">
       <a class="ws-nav-cta" data-path="partner-with-us" href="partner-with-us.html">Partner With Us</a>
     </div>
 
     <!-- Mobile Hamburger Toggle Button (Compact green oval/pill with 3 snowy-white lines) -->
-    <div class="flex lg:hidden items-center justify-end">
+    <div class="ui-5">
       <button aria-controls="ws-mobile-drawer" aria-expanded="false" aria-label="Open Mobile Navigation" class="ws-mobile-menu-pill" id="ws-mobile-menu-btn" type="button">
         <span class="ws-hamburger-bar"></span>
         <span class="ws-hamburger-bar"></span>
@@ -5330,35 +8142,35 @@ header .ws-hero-badge {
     </div>
 
   </div>
-</header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+</header><main class="ui-6"><div class="ui-7">
 <!-- SECTION 1: HERO -->
-<section class="ws-hero ws-hero-full-viewport ws-hero-home relative bg-white text-surface-canvas overflow-hidden flex items-center justify-center">
+<section class="ws-hero ws-hero-full-viewport ws-hero-home ws-hero-style">
   <!-- Subtle Ambient Glow Layer -->
-  <div class="ws-hero-ambient-glow pointer-events-none" aria-hidden="true"></div>
+  <div class="ws-hero-ambient-glow ws-hero-ambient-glow-style" aria-hidden="true"></div>
 
   <!-- Hero Content Container -->
-  <div class="ws-hero-content relative z-10 w-full max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-6 sm:py-8 lg:py-10 text-center flex flex-col items-center">
-    <div class="max-w-[1280px] w-full mx-auto text-center flex flex-col items-center gap-3 sm:gap-4">
+  <div class="ws-hero-content ws-hero-content-style">
+    <div class="ui-11">
       
       <!-- Main Heading -->
-      <h1 class="ws-hero-title font-display-hero text-surface-canvas tracking-tight font-extrabold max-w-[1280px] mx-auto">
+      <h1 class="ws-hero-title ws-hero-title-style">
         Why White?<br>
-        Because Good Food Needs a <span class="text-[#A6F134]">Clean Start.</span>
+        Because Good Food Needs a <span class="ui-13">Clean Start.</span>
       </h1>
 
       <!-- Luminous Accent Line -->
-      <div class="w-12 h-1 bg-accent-lime rounded-full my-1"></div>
+      <div class="ui-14"></div>
 
       <!-- Description -->
-      <div class="ws-hero-desc-wrap max-w-[820px] mx-auto flex flex-col gap-2.5">
-        <p class="ws-hero-desc text-white/85 font-body-lg text-body-lg leading-relaxed mx-auto">
+      <div class="ws-hero-desc-wrap ws-hero-desc-wrap-style">
+        <p class="ws-hero-desc ws-hero-desc-style">
           From storage to packing to dispatch, everything happens in a clean, bright, brand ready space. That's what makes a White Store different from a dark one.
         </p>
       </div>
 
       <!-- CTA Buttons -->
-      <div class="ws-hero-actions pt-2 sm:pt-4 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto">
-        <a class="ws-hero-btn-primary inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full text-sm font-bold shadow-md transition-all duration-200" href="solutions.html">
+      <div class="ws-hero-actions ws-hero-actions-style">
+        <a class="ws-hero-btn-primary ws-hero-btn-primary-style" href="solutions.html">
           <span>Explore Our Solutions</span>
         </a>
       </div>
@@ -5367,14 +8179,14 @@ header .ws-hero-badge {
   </div>
 </section>
 <!-- SECTION 2: WHAT WE DO -->
-<section id="what-we-do" class="ws-what-we-do-section py-8 sm:py-10 lg:py-12 relative overflow-hidden">
-<div class="ws-wwd-container max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-6 sm:gap-7">
+<section id="what-we-do" class="ws-what-we-do-section ws-what-we-do-section-style">
+<div class="ws-wwd-container ws-wwd-container-style">
   <!-- Section Heading & Descriptions (Centered & Compact) -->
-  <div class="max-w-5xl mx-auto text-center flex flex-col items-center gap-2 sm:gap-2.5">
-    <h2 class="ws-home-section-title font-display-hero text-brand-deep-green tracking-tight font-extrabold">
+  <div class="ui-21">
+    <h2 class="ws-home-section-title ws-home-section-title-style">
       We take care of the operations while you focus on building your brand
     </h2>
-    <div class="max-w-[680px] mx-auto text-text-muted font-body-md text-xs sm:text-sm lg:text-[0.9375rem] leading-relaxed space-y-1">
+    <div class="ui-23">
       <p>
         WhiteStores provides the operational backbone that helps brands expand without having to build and manage every facility themselves.
       </p>
@@ -5382,84 +8194,84 @@ header .ws-hero-badge {
   </div>
 
   <!-- Three Service Cards (Equal Height, Compact Padding & Height, Smooth Lift/Glow/Zoom Hover) -->
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+  <div class="ui-24">
     <!-- Card 01: Storage & Distribution -->
-    <a class="ws-wwd-card group bg-surface-canvas rounded-xl p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden border border-border-subtle h-full no-underline" data-path="storage-and-distribution" href="storage-distribution.html" aria-label="Explore Storage and Distribution">
-      <div class="flex flex-col gap-3">
-        <div class="w-full h-[155px] sm:h-[165px] rounded-lg overflow-hidden bg-surface-alt relative">
-          <img alt="WhiteStores facility interior with glass cabin, freezers and tiled storage floor" class="ws-wwd-img w-full h-full object-cover object-center" src="assets/images/facility-interior-glass-cabin.jpeg"/>
+    <a class="ws-wwd-card ws-wwd-card-style hover-group" data-path="storage-and-distribution" href="storage-distribution.html" aria-label="Explore Storage and Distribution">
+      <div class="ui-26">
+        <div class="ui-27">
+          <img alt="WhiteStores facility interior with glass cabin, freezers and tiled storage floor" class="ws-wwd-img ws-wwd-img-style" src="assets/images/facility-interior-glass-cabin.jpeg"/>
         </div>
-        <div class="flex items-center justify-between pt-0.5">
-          <div class="w-9 h-9 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300">
-            <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+        <div class="ui-29">
+          <div class="ui-30">
+            <span class="material-symbols-outlined ui-31">inventory_2</span>
           </div>
-          <span class="font-caption text-xs text-text-muted font-bold tracking-widest">01</span>
+          <span class="ui-32">01</span>
         </div>
-        <div class="flex flex-col gap-1.5">
-          <h3 class="font-headline-sm text-base sm:text-[1.0625rem] font-bold text-brand-deep-green leading-snug">Storage &amp; Distribution</h3>
-          <p class="font-body-sm text-xs sm:text-[0.8125rem] text-text-muted leading-relaxed">
+        <div class="ui-33">
+          <h3 class="ui-34">Storage &amp; Distribution</h3>
+          <p class="ui-35">
             Product storage, inventory handling and distribution support through professionally managed facilities.
           </p>
         </div>
       </div>
-      <div class="pt-3 mt-3 border-t border-border-subtle flex items-center justify-between">
-        <span class="font-label-action text-xs sm:text-[0.8125rem] font-bold text-brand-deep-green group-hover:text-secondary transition-colors">Explore Storage &amp; Distribution</span>
-        <span class="ws-wwd-corner-arrow w-7 h-7 rounded-full bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300" aria-hidden="true">
-          <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+      <div class="ui-36">
+        <span class="ui-37">Explore Storage &amp; Distribution</span>
+        <span class="ws-wwd-corner-arrow ws-wwd-corner-arrow-style" aria-hidden="true">
+          <span class="material-symbols-outlined ui-39">arrow_forward</span>
         </span>
       </div>
     </a>
 
     <!-- Card 02: Commerce Operations -->
-    <a class="ws-wwd-card group bg-surface-canvas rounded-xl p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden border border-border-subtle h-full no-underline" data-path="commerce-operations" href="commerce-operations.html" aria-label="Explore Commerce Operations">
-      <div class="flex flex-col gap-3">
-        <div class="w-full h-[155px] sm:h-[165px] rounded-lg overflow-hidden bg-surface-alt relative">
-          <img alt="Staff member packing a Kwality Wall's order bag at the freezer counter" class="ws-wwd-img w-full h-full object-cover object-[center_68%]" src="assets/images/staff-packing-kwality-walls-bag.jpeg"/>
+    <a class="ws-wwd-card ws-wwd-card-style hover-group" data-path="commerce-operations" href="commerce-operations.html" aria-label="Explore Commerce Operations">
+      <div class="ui-26">
+        <div class="ui-27">
+          <img alt="Staff member packing a Kwality Wall's order bag at the freezer counter" class="ws-wwd-img ws-wwd-img-style-40" src="assets/images/staff-packing-kwality-walls-bag.jpeg"/>
         </div>
-        <div class="flex items-center justify-between pt-0.5">
-          <div class="w-9 h-9 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300">
-            <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+        <div class="ui-29">
+          <div class="ui-30">
+            <span class="material-symbols-outlined ui-31">shopping_bag</span>
           </div>
-          <span class="font-caption text-xs text-text-muted font-bold tracking-widest">02</span>
+          <span class="ui-32">02</span>
         </div>
-        <div class="flex flex-col gap-1.5">
-          <h3 class="font-headline-sm text-base sm:text-[1.0625rem] font-bold text-brand-deep-green leading-snug">Commerce Operations</h3>
-          <p class="font-body-sm text-xs sm:text-[0.8125rem] text-text-muted leading-relaxed">
+        <div class="ui-33">
+          <h3 class="ui-34">Commerce Operations</h3>
+          <p class="ui-35">
             End-to-end operational support for brands selling through Swiggy, Zomato, Ownly and other commerce channels.
           </p>
         </div>
       </div>
-      <div class="pt-3 mt-3 border-t border-border-subtle flex items-center justify-between">
-        <span class="font-label-action text-xs sm:text-[0.8125rem] font-bold text-brand-deep-green group-hover:text-secondary transition-colors">Explore Commerce Operations</span>
-        <span class="ws-wwd-corner-arrow w-7 h-7 rounded-full bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300">
-          <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+      <div class="ui-36">
+        <span class="ui-37">Explore Commerce Operations</span>
+        <span class="ws-wwd-corner-arrow ws-wwd-corner-arrow-style">
+          <span class="material-symbols-outlined ui-39">arrow_forward</span>
         </span>
       </div>
     </a>
 
     <!-- Card 03: Quick Kitchen -->
-    <a class="ws-wwd-card group bg-surface-canvas rounded-xl p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden border border-border-subtle h-full no-underline" data-path="quick-kitchen" href="quick-kitchen.html" aria-label="Explore Quick Kitchen">
-      <div class="flex flex-col gap-3">
-        <div class="w-full h-[155px] sm:h-[165px] rounded-lg overflow-hidden bg-surface-alt relative">
-          <img alt="WhiteStores Quick Kitchen with granite counters, food prep appliances and tiled work area" class="ws-wwd-img w-full h-full object-cover object-[center_58%]" src="assets/images/KCN.jpeg"/>
+    <a class="ws-wwd-card ws-wwd-card-style hover-group" data-path="quick-kitchen" href="quick-kitchen.html" aria-label="Explore Quick Kitchen">
+      <div class="ui-26">
+        <div class="ui-27">
+          <img alt="WhiteStores Quick Kitchen with granite counters, food prep appliances and tiled work area" class="ws-wwd-img ws-wwd-img-style-41" src="assets/images/KCN.jpeg"/>
         </div>
-        <div class="flex items-center justify-between pt-0.5">
-          <div class="w-9 h-9 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300">
-            <span class="material-symbols-outlined text-[20px]">skillet</span>
+        <div class="ui-29">
+          <div class="ui-30">
+            <span class="material-symbols-outlined ui-31">skillet</span>
           </div>
-          <span class="font-caption text-xs text-text-muted font-bold tracking-widest">03</span>
+          <span class="ui-32">03</span>
         </div>
-        <div class="flex flex-col gap-1.5">
-          <h3 class="font-headline-sm text-base sm:text-[1.0625rem] font-bold text-brand-deep-green leading-snug">Quick Kitchen</h3>
-          <p class="font-body-sm text-xs sm:text-[0.8125rem] text-text-muted leading-relaxed">
+        <div class="ui-33">
+          <h3 class="ui-34">Quick Kitchen</h3>
+          <p class="ui-35">
             On-demand kitchen operations for food brands. We prepare, finish and fulfil ready-to-eat products according to your SOPs.
           </p>
         </div>
       </div>
-      <div class="pt-3 mt-3 border-t border-border-subtle flex items-center justify-between">
-        <span class="font-label-action text-xs sm:text-[0.8125rem] font-bold text-brand-deep-green group-hover:text-secondary transition-colors">Explore Quick Kitchen</span>
-        <span class="ws-wwd-corner-arrow w-7 h-7 rounded-full bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors duration-300">
-          <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+      <div class="ui-36">
+        <span class="ui-37">Explore Quick Kitchen</span>
+        <span class="ws-wwd-corner-arrow ws-wwd-corner-arrow-style">
+          <span class="material-symbols-outlined ui-39">arrow_forward</span>
         </span>
       </div>
     </a>
@@ -5468,83 +8280,83 @@ header .ws-hero-badge {
 </div>
 </section>
 <!-- SECTION 3: BUILT AROUND YOUR BUSINESS -->
-<section class="bg-surface-alt py-space-3xl">
-<div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-space-2xl items-center">
-<div class="lg:col-span-6 flex flex-col gap-space-lg">
-<div class="flex flex-col gap-space-xs">
-<h2 class="font-headline-lg text-headline-lg text-brand-deep-green tracking-tight">
+<section class="ui-42">
+<div class="ui-43">
+<div class="ui-44">
+<div class="ui-45">
+<h2 class="ui-46">
             Your business model. Your choice of support.
           </h2>
 </div>
-<div class="space-y-space-sm text-text-muted font-body-md text-body-md">
+<div class="ui-47">
 <p>
             Every brand needs different support. WhiteStores offers flexible, independent services that fit the way your business works.
           </p>
 </div>
 <!-- Supporting Highlight Pills -->
-<div class="flex flex-col gap-space-sm pt-space-xs">
-<div class="bg-surface-canvas rounded-lg p-space-md border border-border-subtle flex items-center gap-space-md shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green">
-<span class="material-symbols-outlined text-[20px]">warehouse</span>
+<div class="ui-48">
+<div class="ui-49">
+<div class="ui-50">
+<span class="material-symbols-outlined ui-31">warehouse</span>
 </div>
-<span class="font-body-md text-body-md font-semibold text-text-primary">Need storage and inventory support? We can help.</span>
+<span class="ui-51">Need storage and inventory support? We can help.</span>
 </div>
-<div class="bg-surface-canvas rounded-lg p-space-md border border-border-subtle flex items-center gap-space-md shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green">
-<span class="material-symbols-outlined text-[20px]">storefront</span>
+<div class="ui-49">
+<div class="ui-50">
+<span class="material-symbols-outlined ui-31">storefront</span>
 </div>
-<span class="font-body-md text-body-md font-semibold text-text-primary">Need someone to manage daily commerce operations? We can help.</span>
+<span class="ui-51">Need someone to manage daily commerce operations? We can help.</span>
 </div>
-<div class="bg-surface-canvas rounded-lg p-space-md border border-border-subtle flex items-center gap-space-md shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green">
-<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+<div class="ui-49">
+<div class="ui-50">
+<span class="material-symbols-outlined ui-31">soup_kitchen</span>
 </div>
-<span class="font-body-md text-body-md font-semibold text-text-primary">Need a kitchen team to prepare your ready-to-eat menu? We can help.</span>
+<span class="ui-51">Need a kitchen team to prepare your ready-to-eat menu? We can help.</span>
 </div>
 </div>
-<div class="p-space-md rounded-lg bg-brand-deep-green text-surface-canvas mt-space-xs flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-accent-lime text-[24px]">tune</span>
-<p class="font-label-step text-label-step text-surface-canvas">
+<div class="ui-52">
+<span class="material-symbols-outlined ui-53">tune</span>
+<p class="ui-54">
             You choose what you need. We take care of the execution.
           </p>
 </div>
 </div>
-<div class="lg:col-span-6 grid grid-cols-2 gap-space-md">
-<div class="space-y-space-md">
-<div class="rounded-xl overflow-hidden shadow-sm aspect-[4/5] bg-surface">
-<img class="w-full h-full object-cover" data-alt="Cardboard delivery box embossed with crisp WhiteStores logo sitting on a wooden logistics packaging desk with soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUEokXYs3Tqu9a3kn7M47N833-FJ-e_m27Rj87jS05myUD-RPI5BaGKOcuMg4HHRv0CFWezeofi_RqNUd-ZkGcs3ZFM7-d9-9nZPZeVp0SjJtIqT6gIkP4npi673K9msENXfZ3F40gvvvHGDCnZVE31pIunnN0F_FZuwgFUe-9Wi0LvH1bxTNlf1LVWB9lhCW93T8JWM9fdJfmJ62BaLRyNQHdo0CN3Lu-hOgAdPno"/>
+<div class="ui-55">
+<div class="ui-56">
+<div class="ui-57">
+<img class="ui-58" data-alt="Cardboard delivery box embossed with crisp WhiteStores logo sitting on a wooden logistics packaging desk with soft warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUEokXYs3Tqu9a3kn7M47N833-FJ-e_m27Rj87jS05myUD-RPI5BaGKOcuMg4HHRv0CFWezeofi_RqNUd-ZkGcs3ZFM7-d9-9nZPZeVp0SjJtIqT6gIkP4npi673K9msENXfZ3F40gvvvHGDCnZVE31pIunnN0F_FZuwgFUe-9Wi0LvH1bxTNlf1LVWB9lhCW93T8JWM9fdJfmJ62BaLRyNQHdo0CN3Lu-hOgAdPno"/>
 </div>
-<div class="p-space-lg rounded-xl bg-surface-canvas border border-border-subtle shadow-sm">
-<span class="font-caption text-caption text-secondary font-bold uppercase tracking-wider block mb-1">Flexibility</span>
-<p class="font-headline-sm text-sm font-semibold text-text-primary">No forced bundled services. Pay only for what your brand uses.</p>
+<div class="ui-59">
+<span class="ui-60">Flexibility</span>
+<p class="ui-61">No forced bundled services. Pay only for what your brand uses.</p>
 </div>
 </div>
-<div class="space-y-space-md pt-space-xl">
-<div class="p-space-lg rounded-xl bg-brand-deep-green text-surface-canvas shadow-sm">
-<span class="font-caption text-caption text-accent-lime font-bold uppercase tracking-wider block mb-1">Single SOP Standard</span>
-<p class="font-headline-sm text-sm font-semibold text-surface-canvas">Your recipe, packaging guidelines, and temperature protocols strictly observed.</p>
+<div class="ui-62">
+<div class="ui-63">
+<span class="ui-64">Single SOP Standard</span>
+<p class="ui-65">Your recipe, packaging guidelines, and temperature protocols strictly observed.</p>
 </div>
-<div class="rounded-xl overflow-hidden shadow-sm aspect-[4/5] bg-surface">
-<img class="w-full h-full object-cover" data-alt="Wide perspective inside a high-standard industrial central production unit with stainless steel tables, green branding on the wall, and immaculate floors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI1l2nRnrBtm30Tlo5_m864hfMkYZS4M5YeG1Na6yEG9DYSo02LPMYFEnIscaa5Zy3LKDxnhCVm9_evIJyR6Uslp1vw8eQ6_CSu0loe-zLTgOk_7TV-uPoxAB47BYwC1koBlBIdiuz3OaHsDxYX0I1pmjIZPFGBq0B_YfofSl8hkpw4d57tybyFLIQbZNeJSfVHWMZDTdu4d0nXwJAImfYu9AsixtZ484iY6ul9cr1"/>
+<div class="ui-57">
+<img class="ui-58" data-alt="Wide perspective inside a high-standard industrial central production unit with stainless steel tables, green branding on the wall, and immaculate floors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI1l2nRnrBtm30Tlo5_m864hfMkYZS4M5YeG1Na6yEG9DYSo02LPMYFEnIscaa5Zy3LKDxnhCVm9_evIJyR6Uslp1vw8eQ6_CSu0loe-zLTgOk_7TV-uPoxAB47BYwC1koBlBIdiuz3OaHsDxYX0I1pmjIZPFGBq0B_YfofSl8hkpw4d57tybyFLIQbZNeJSfVHWMZDTdu4d0nXwJAImfYu9AsixtZ484iY6ul9cr1"/>
 </div>
 </div>
 </div>
 </div>
 </section>
 <!-- SECTION 4: OUR COMMERCE ECOSYSTEM -->
-<section class="bg-surface py-space-3xl">
-<div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-xl text-center items-center">
-<div class="max-w-5xl flex flex-col items-center gap-space-xs">
-<h2 class="ws-home-section-title font-headline-lg text-brand-deep-green tracking-tight">
+<section class="ui-66">
+<div class="ui-67">
+<div class="ui-68">
+<h2 class="ws-home-section-title ws-home-section-title-style-69">
           Helping brands operate across food-commerce channels.
         </h2>
-<p class="font-body-md text-body-md text-text-muted mt-space-xs">
+<p class="ui-70">
           We support brands with the operational infrastructure required to serve customers through digital commerce platforms.
         </p>
 </div>
 
 <!-- Compact Logo Showcase: Swiggy, Zomato, Ownly -->
-<div class="ws-logo-showcase my-1">
+<div class="ws-logo-showcase ws-logo-showcase-style">
   <span class="ws-logo-label">COMMERCE PLATFORMS WE SUPPORT</span>
   <div class="ws-logo-grid">
     <div class="ws-logo-card" title="Swiggy">
@@ -5559,8 +8371,8 @@ header .ws-hero-badge {
   </div>
 </div>
 
-<div class="max-w-xl text-center mx-auto">
-<p class="font-body-sm text-body-sm text-text-muted">
+<div class="ui-72">
+<p class="ui-73">
           From inventory handling and order processing to preparation and dispatch, our teams manage the operational side of the business.
         </p>
 </div>
@@ -5568,27 +8380,27 @@ header .ws-hero-badge {
 </section>
 
 <!-- SECTION 4B: THREE FEATURE CARDS (BUILT AROUND YOUR BRAND) -->
-<section class="ws-feature-cards-section bg-surface py-10 sm:py-12 border-b border-border-subtle">
-  <div class="ws-feature-cards-shell max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<section class="ws-feature-cards-section ws-feature-cards-section-style">
+  <div class="ws-feature-cards-shell ws-feature-cards-shell-style">
     <div class="ws-feature-marquee" aria-label="Feature highlights">
       <div class="ws-feature-marquee-track">
         <div class="ws-feature-marquee-group">
           <!-- Card 01 – Better Operational Standards -->
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">verified_user</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-79">
+                  <span class="material-symbols-outlined ui-80">verified_user</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 01 · Better Operational Standards
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 min-h-[1.75rem] md:min-h-[3rem] flex items-start">
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style">
                   Built around your brand.
                 </h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">
+                <p class="ws-card-desc ws-card-desc-style">
                   Professionally managed operating environments, organised product handling and defined processes designed around brand requirements.
                 </p>
               </div>
@@ -5596,21 +8408,21 @@ header .ws-hero-badge {
           </div>
 
           <!-- Card 02 – Product-Specific Care -->
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">inventory_2</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-79">
+                  <span class="material-symbols-outlined ui-80">inventory_2</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 02 · Product-Specific Care
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 min-h-[1.75rem] md:min-h-[3rem] flex items-start">
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style">
                   Every product deserves the right care.
                 </h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">
+                <p class="ws-card-desc ws-card-desc-style">
                   Storage arrangements and inventory handling planned around product type, storage requirements and agreed handling instructions.
                 </p>
               </div>
@@ -5618,21 +8430,21 @@ header .ws-hero-badge {
           </div>
 
           <!-- Card 03 – Commerce-Ready Operations -->
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green group-hover:bg-accent-lime transition-colors flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">conveyor_belt</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-79">
+                  <span class="material-symbols-outlined ui-80">conveyor_belt</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 03 · Commerce-Ready Operations
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 min-h-[1.75rem] md:min-h-[3rem] flex items-start">
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style">
                   Ready for the next order.
                 </h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">
+                <p class="ws-card-desc ws-card-desc-style">
                   From inventory management and order processing to picking, packing, dispatch and kitchen preparation, our teams support day-to-day execution.
                 </p>
               </div>
@@ -5642,51 +8454,51 @@ header .ws-hero-badge {
 
         <!-- Duplicate group for seamless infinite scroll (mobile only) -->
         <div class="ws-feature-marquee-group ws-feature-marquee-clone" aria-hidden="true">
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">verified_user</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-85">
+                  <span class="material-symbols-outlined ui-80">verified_user</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 01 · Better Operational Standards
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 flex items-start">Built around your brand.</h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">Professionally managed operating environments, organised product handling and defined processes designed around brand requirements.</p>
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style-86">Built around your brand.</h3>
+                <p class="ws-card-desc ws-card-desc-style">Professionally managed operating environments, organised product handling and defined processes designed around brand requirements.</p>
               </div>
             </div>
           </div>
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">inventory_2</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-85">
+                  <span class="material-symbols-outlined ui-80">inventory_2</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 02 · Product-Specific Care
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 flex items-start">Every product deserves the right care.</h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">Storage arrangements and inventory handling planned around product type, storage requirements and agreed handling instructions.</p>
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style-86">Every product deserves the right care.</h3>
+                <p class="ws-card-desc ws-card-desc-style">Storage arrangements and inventory handling planned around product type, storage requirements and agreed handling instructions.</p>
               </div>
             </div>
           </div>
-          <div class="ws-feature-card group relative bg-surface-canvas rounded-xl p-5 sm:p-6 border border-border-subtle shadow-xs flex flex-col justify-between h-full">
-            <div class="flex flex-col flex-grow">
-              <div class="ws-card-header flex items-center justify-between gap-2.5 min-h-[40px]">
-                <div class="w-10 h-10 rounded-lg bg-surface-alt flex items-center justify-center text-brand-deep-green flex-shrink-0">
-                  <span class="material-symbols-outlined text-xl select-none">conveyor_belt</span>
+          <div class="ws-feature-card ws-feature-card-style hover-group">
+            <div class="ui-77">
+              <div class="ws-card-header ws-card-header-style">
+                <div class="ui-85">
+                  <span class="material-symbols-outlined ui-80">conveyor_belt</span>
                 </div>
-                <span class="ws-card-badge text-[0.6875rem] font-extrabold uppercase tracking-wider text-[#013125]">
+                <span class="ws-card-badge ws-card-badge-style">
                   Card 03 · Commerce-Ready Operations
                 </span>
               </div>
-              <div class="ws-card-body flex flex-col flex-grow pt-1">
-                <h3 class="ws-card-heading text-lg font-bold text-brand-deep-green tracking-tight mb-1.5 flex items-start">Ready for the next order.</h3>
-                <p class="ws-card-desc text-xs sm:text-sm text-text-muted font-normal leading-relaxed">From inventory management and order processing to picking, packing, dispatch and kitchen preparation, our teams support day-to-day execution.</p>
+              <div class="ws-card-body ws-card-body-style">
+                <h3 class="ws-card-heading ws-card-heading-style-86">Ready for the next order.</h3>
+                <p class="ws-card-desc ws-card-desc-style">From inventory management and order processing to picking, packing, dispatch and kitchen preparation, our teams support day-to-day execution.</p>
               </div>
             </div>
           </div>
@@ -5697,131 +8509,131 @@ header .ws-hero-badge {
 </section>
 
 <!-- SECTION 4C: WHITE STORES vs. DARK STORES (COMPARISON SECTION) -->
-<section id="difference" class="ws-comparison-section bg-surface-alt py-8 sm:py-10 lg:py-12 relative overflow-hidden">
-  <div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-6 sm:gap-7">
+<section id="difference" class="ws-comparison-section ws-comparison-section-style">
+  <div class="ws-wwd-container-style">
 
     <!-- 1. Section Header / Introduction -->
-    <div class="max-w-5xl mx-auto text-center flex flex-col items-center">
+    <div class="ui-88">
       <!-- Main Heading -->
-      <h2 class="ws-home-section-title font-extrabold tracking-tight text-[#013125] mb-3">
-        Why we call it <span class="text-[#436900]">White Store.</span>
+      <h2 class="ws-home-section-title ws-home-section-title-style-89">
+        Why we call it <span class="ui-90">White Store.</span>
       </h2>
       <!-- Lime Decorative Accent Line -->
-      <div class="w-12 h-1 bg-[#A6F134] rounded-full mx-auto my-3" aria-hidden="true"></div>
+      <div class="ui-91" aria-hidden="true"></div>
 
       <!-- Supporting Description -->
-      <p class="font-body-md text-xs sm:text-sm lg:text-[0.9375rem] text-text-muted font-normal leading-relaxed max-w-3xl">
+      <p class="ui-92">
         Most quick commerce setups are dark stores - closed warehouses built only for speed. Ours are White Stores: clean, bright and brand ready, with your products handled with premium care.
       </p>
     </div>
 
     <!-- 2. Dark Stores vs. WhiteStores Comparison (Two-Column Layout) -->
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-6 items-stretch w-full">
+    <div class="ui-93">
       
       <!-- LEFT SIDE – DARK STORES -->
-      <div class="ws-comparison-card ws-comparison-darkstore relative rounded-xl p-5 sm:p-6 lg:p-7 bg-[#252C29] border border-[#252C29] shadow-xs flex flex-col justify-between transition-all duration-300">
+      <div class="ws-comparison-card ws-comparison-darkstore ws-comparison-card-style">
         <div>
           <!-- Label -->
-          <div class="ws-editorial-label inline-flex items-center gap-2 w-fit mb-3">
-            <span class="w-1.5 h-1.5 rounded-full bg-white/50"></span>
-            <span class="text-[0.7rem] font-bold text-white/70 uppercase tracking-wider">Conventional Model</span>
+          <div class="ws-editorial-label ws-editorial-label-style">
+            <span class="ui-96"></span>
+            <span class="ui-97">Conventional Model</span>
           </div>
 
           <!-- Heading -->
-          <h3 class="ws-comparison-heading-dark text-xl sm:text-2xl font-extrabold tracking-tight mb-1">
+          <h3 class="ws-comparison-heading-dark ws-comparison-heading-dark-style">
             Dark Store
           </h3>
-          <p class="text-sm sm:text-base font-semibold text-white/85 tracking-tight mb-3">
+          <p class="ui-99">
             Location-led operations.
           </p>
 
           <!-- Supporting Points -->
-          <ul class="space-y-2.5 text-white/75 text-xs sm:text-sm leading-relaxed">
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-white/45 text-base mt-0.5 select-none shrink-0">radio_button_unchecked</span>
+          <ul class="ui-100">
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-102">radio_button_unchecked</span>
               <span>Infrastructure centred around local inventory and fulfilment.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-white/45 text-base mt-0.5 select-none shrink-0">radio_button_unchecked</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-102">radio_button_unchecked</span>
               <span>Operating setup organised around individual locations.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-white/45 text-base mt-0.5 select-none shrink-0">radio_button_unchecked</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-102">radio_button_unchecked</span>
               <span>Focus on storing and fulfilling nearby customer orders.</span>
             </li>
           </ul>
         </div>
 
-        <div class="mt-5 pt-3 border-t border-white/15 text-[0.7rem] text-white/60 flex items-center justify-between">
+        <div class="ui-103">
           <span>Conventional location-centric structure</span>
-          <span class="material-symbols-outlined text-white/40 text-sm select-none">storefront</span>
+          <span class="material-symbols-outlined ui-104">storefront</span>
         </div>
       </div>
 
       <!-- RIGHT SIDE – WHITE STORES (Visually Prominent) -->
-      <div class="ws-comparison-card ws-comparison-whitestores relative rounded-xl p-5 sm:p-6 lg:p-7 bg-white border-2 border-[#436900] shadow-md hover:shadow-lg flex flex-col justify-between transition-all duration-300 relative overflow-hidden">
+      <div class="ws-comparison-card ws-comparison-whitestores ws-comparison-card-style-105">
         <div>
           <!-- Label -->
-          <div class="ws-editorial-label inline-flex items-center gap-2 w-fit mb-3">
-            <span class="w-1.5 h-1.5 rounded-full bg-[#A6F134]"></span>
-            <span class="text-[0.7rem] font-extrabold text-[#013125] uppercase tracking-wider">The WhiteStores Approach</span>
+          <div class="ws-editorial-label ws-editorial-label-style">
+            <span class="ui-106"></span>
+            <span class="ui-107">The WhiteStores Approach</span>
           </div>
 
           <!-- Heading -->
-          <h3 class="ws-comparison-heading-white text-xl sm:text-2xl font-extrabold tracking-tight mb-1 flex items-center gap-2">
+          <h3 class="ws-comparison-heading-white ws-comparison-heading-white-style">
             <span>White Store</span>
-            <span class="material-symbols-outlined text-[#436900] text-xl select-none">verified</span>
+            <span class="material-symbols-outlined ui-109">verified</span>
           </h3>
-          <p class="text-sm sm:text-base font-semibold text-brand-deep-green tracking-tight mb-3">
+          <p class="ui-110">
             Built around your brand.
           </p>
 
           <!-- Supporting Points (5 points) -->
-          <ul class="space-y-2.5 text-text-primary text-xs sm:text-sm leading-relaxed">
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[#436900] text-base mt-0.5 select-none shrink-0">check_circle</span>
-              <span class="font-medium text-brand-deep-green">Brand-specific operational requirements.</span>
+          <ul class="ui-111">
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-112">check_circle</span>
+              <span class="ui-113">Brand-specific operational requirements.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[#436900] text-base mt-0.5 select-none shrink-0">check_circle</span>
-              <span class="font-medium text-brand-deep-green">Flexible storage, inventory and distribution support.</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-112">check_circle</span>
+              <span class="ui-113">Flexible storage, inventory and distribution support.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[#436900] text-base mt-0.5 select-none shrink-0">check_circle</span>
-              <span class="font-medium text-brand-deep-green">Commerce operations, picking, packing and dispatch.</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-112">check_circle</span>
+              <span class="ui-113">Commerce operations, picking, packing and dispatch.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[#436900] text-base mt-0.5 select-none shrink-0">check_circle</span>
-              <span class="font-medium text-brand-deep-green">On-demand kitchen operations based on brand-defined SOPs.</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-112">check_circle</span>
+              <span class="ui-113">On-demand kitchen operations based on brand-defined SOPs.</span>
             </li>
-            <li class="flex items-start gap-2.5">
-              <span class="material-symbols-outlined text-[#436900] text-base mt-0.5 select-none shrink-0">check_circle</span>
-              <span class="font-medium text-brand-deep-green">Independent or combined services based on business requirements.</span>
+            <li class="ui-101">
+              <span class="material-symbols-outlined ui-112">check_circle</span>
+              <span class="ui-113">Independent or combined services based on business requirements.</span>
             </li>
           </ul>
         </div>
 
-        <div class="mt-5 pt-3 border-t border-[#436900]/30 text-[0.7rem] font-semibold text-[#436900] flex items-center justify-between">
+        <div class="ui-114">
           <span>Brand-led operations &amp; multi-service flexibility</span>
-          <span class="material-symbols-outlined text-[#436900] text-sm select-none">award_star</span>
+          <span class="material-symbols-outlined ui-115">award_star</span>
         </div>
       </div>
 
     </div>
 
     <!-- 3. Existing Call To Action (CTA) -->
-    <div class="w-full pt-4 sm:pt-5 border-t border-border-subtle flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+    <div class="ui-116">
       <div>
-        <h4 class="text-base sm:text-lg font-bold text-brand-deep-green tracking-tight">
+        <h4 class="ui-117">
           Looking for an operational partner built around your brand?
         </h4>
-        <p class="text-xs sm:text-sm text-text-muted mt-0.5">
+        <p class="ui-118">
           Explore our dedicated storage, commerce fulfillment and on-demand kitchen solutions.
         </p>
       </div>
-      <a href="partner-with-us.html" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-accent-lime text-brand-deep-green font-bold text-xs sm:text-sm tracking-wide shadow-xs hover:bg-[#95DC2B] hover:scale-[1.02] transition-all duration-200 shrink-0">
+      <a href="partner-with-us.html" class="ui-119">
         <span>Partner With Us</span>
-        <span class="material-symbols-outlined text-base select-none">arrow_forward</span>
+        <span class="material-symbols-outlined ui-120">arrow_forward</span>
       </a>
     </div>
 
@@ -5830,185 +8642,185 @@ header .ws-hero-badge {
 
 
 <!-- SECTION 5: CATEGORIES WE WORK WITH -->
-<section class="bg-surface-alt py-space-3xl">
-<div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col gap-space-2xl">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
-<div class="max-w-xl flex flex-col gap-space-xs">
-<h2 class="font-headline-lg text-headline-lg text-brand-deep-green tracking-tight">
+<section class="ui-42">
+<div class="ui-121">
+<div class="ui-122">
+<div class="ui-123">
+<h2 class="ui-46">
             Different products. One operational partner.
           </h2>
-<p class="font-body-md text-body-md text-text-muted mt-space-xs">
+<p class="ui-70">
             We support a range of food and FMCG products, depending on storage and handling needs.
           </p>
 </div>
-<span class="font-caption text-caption text-text-muted">5 Primary Operational Verticals</span>
+<span class="ui-124">5 Primary Operational Verticals</span>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<div class="ui-125">
 <!-- Vertical 1 -->
-<div class="bg-surface-canvas rounded-xl overflow-hidden border border-border-subtle shadow-sm flex flex-col group hover:shadow-lg transition-shadow" style="transform: translateY(0px);">
-<div class="h-48 overflow-hidden bg-surface">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisanal bowls of gourmet strawberry and pistachio ice cream scoops with fresh berries in a clean, modern studio commercial food setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe7cs9OJQYf_0Dv4aVAN4WVm3pK6eBJ9doSMEtp7fS6G06POy5Qexb8aUjnYuVITYt5CGku247NCSW674DISKxcLWBOWGxfbps_3-ki0Vl3afhVR0_ioFJE8OppQbp5i05hbVkegWeKjokHKwIPKysi5v5y321Mh3ZUMax0PFDM4bUOCBwV2F1D4ym5QgYs2datP0qIZ4D7BTPVvCRryt1E220nL5458Kj08SNa3M8"/>
+<div class="ui-126 hover-group" style="transform: translateY(0px);">
+<div class="ui-127">
+<img class="ui-128" data-alt="Artisanal bowls of gourmet strawberry and pistachio ice cream scoops with fresh berries in a clean, modern studio commercial food setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe7cs9OJQYf_0Dv4aVAN4WVm3pK6eBJ9doSMEtp7fS6G06POy5Qexb8aUjnYuVITYt5CGku247NCSW674DISKxcLWBOWGxfbps_3-ki0Vl3afhVR0_ioFJE8OppQbp5i05hbVkegWeKjokHKwIPKysi5v5y321Mh3ZUMax0PFDM4bUOCBwV2F1D4ym5QgYs2datP0qIZ4D7BTPVvCRryt1E220nL5458Kj08SNa3M8"/>
 </div>
-<div class="p-space-lg flex flex-col gap-space-xs flex-1">
-<div class="flex items-center gap-space-xs text-secondary mb-1">
-<span class="material-symbols-outlined text-[18px]">ac_unit</span>
-<span class="font-caption text-caption uppercase tracking-wider font-bold">Sub-Zero Storage</span>
+<div class="ui-129">
+<div class="ui-130">
+<span class="material-symbols-outlined ui-131">ac_unit</span>
+<span class="ui-132">Sub-Zero Storage</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-brand-deep-green">Frozen Foods</h3>
-<p class="font-body-sm text-body-sm text-text-muted mt- space-xs">
+<h3 class="ui-133">Frozen Foods</h3>
+<p class="ui-134">
               Ice creams, frozen snacks, frozen meals and other frozen products.
             </p>
 </div>
 </div>
 <!-- Vertical 2 -->
-<div class="bg-surface-canvas rounded-xl overflow-hidden border border-border-subtle shadow-sm flex flex-col group hover:shadow-lg transition-shadow" style="transform: translateY(0px);">
-<div class="h-48 overflow-hidden bg-surface">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Artisan chocolate blocks, handcrafted confectionery, and baked pastries elegantly presented on dark slate with soft dramatic culinary lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJV72wBqYT6swVA52uecu4BN8bDjvP-x7td6Pq0zQDeGKWMIrMY5GKjNYFipJo2tOs5RfhQE0nZy14OZzp7PFZCtQzGdvDgW9UQOG1TeAN_L6oorL74w7qLLAJf67xLve1i2qNkALpieazS0doG3GkNltP2ZgvvGfueRDyeDlCaXuXJQjRRP9lDQ6YSA8h17EO2iIozJzGYoMsCPG2shc_itbW760BSGIv4QIFPpj-"/>
+<div class="ui-126 hover-group" style="transform: translateY(0px);">
+<div class="ui-127">
+<img class="ui-128" data-alt="Artisan chocolate blocks, handcrafted confectionery, and baked pastries elegantly presented on dark slate with soft dramatic culinary lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJV72wBqYT6swVA52uecu4BN8bDjvP-x7td6Pq0zQDeGKWMIrMY5GKjNYFipJo2tOs5RfhQE0nZy14OZzp7PFZCtQzGdvDgW9UQOG1TeAN_L6oorL74w7qLLAJf67xLve1i2qNkALpieazS0doG3GkNltP2ZgvvGfueRDyeDlCaXuXJQjRRP9lDQ6YSA8h17EO2iIozJzGYoMsCPG2shc_itbW760BSGIv4QIFPpj-"/>
 </div>
-<div class="p-space-lg flex flex-col gap-space-xs flex-1">
-<div class="flex items-center gap-space-xs text-secondary mb-1">
-<span class="material-symbols-outlined text-[18px]">cake</span>
-<span class="font-caption text-caption uppercase tracking-wider font-bold">Chilled &amp; Ambient</span>
+<div class="ui-129">
+<div class="ui-130">
+<span class="material-symbols-outlined ui-131">cake</span>
+<span class="ui-132">Chilled &amp; Ambient</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-brand-deep-green">Desserts &amp; Confectionery</h3>
-<p class="font-body-sm text-body-sm text-text-muted mt-space-xs">
+<h3 class="ui-133">Desserts &amp; Confectionery</h3>
+<p class="ui-135">
               Cakes, desserts, chocolates, mithais and confectionery.
             </p>
 </div>
 </div>
 <!-- Vertical 3 -->
-<div class="bg-surface-canvas rounded-xl overflow-hidden border border-border-subtle shadow-sm flex flex-col group hover:shadow-lg transition-shadow" style="transform: translateY(0px);">
-<div class="h-48 overflow-hidden bg-surface">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Assortment of packaged premium snack jars, cookies, and gourmet condiments arranged on clean minimalist retail packaging shelves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr_hJhD3_V4WJD0umVHp5d5q_qd00iDtuCHhGOWUzuTB2ERL1sbS1gklLrCYJRRFzs_9XDNypxXiaoQrqQUmTuXZhWZwYPJPAyqieJmMTUS5KyANCEcLLaRh5hSfRfDQZulvZiSLtgriKchxP0sm9px58b67bvOwVKhW52hi0tZY-90MuwJmg-H21TcY1BDhfdK0vn6RVCARgg_ypyplN3HxrgWhKTPiBbPNqorS-r"/>
+<div class="ui-126 hover-group" style="transform: translateY(0px);">
+<div class="ui-127">
+<img class="ui-128" data-alt="Assortment of packaged premium snack jars, cookies, and gourmet condiments arranged on clean minimalist retail packaging shelves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAr_hJhD3_V4WJD0umVHp5d5q_qd00iDtuCHhGOWUzuTB2ERL1sbS1gklLrCYJRRFzs_9XDNypxXiaoQrqQUmTuXZhWZwYPJPAyqieJmMTUS5KyANCEcLLaRh5hSfRfDQZulvZiSLtgriKchxP0sm9px58b67bvOwVKhW52hi0tZY-90MuwJmg-H21TcY1BDhfdK0vn6RVCARgg_ypyplN3HxrgWhKTPiBbPNqorS-r"/>
 </div>
-<div class="p-space-lg flex flex-col gap-space-xs flex-1">
-<div class="flex items-center gap-space-xs text-secondary mb-1">
-<span class="material-symbols-outlined text-[18px]">package_2</span>
-<span class="font-caption text-caption uppercase tracking-wider font-bold">Ambient Warehousing</span>
+<div class="ui-129">
+<div class="ui-130">
+<span class="material-symbols-outlined ui-131">package_2</span>
+<span class="ui-132">Ambient Warehousing</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-brand-deep-green">Packaged Foods &amp; Snacks</h3>
-<p class="font-body-sm text-body-sm text-text-muted mt-space-xs">
+<h3 class="ui-133">Packaged Foods &amp; Snacks</h3>
+<p class="ui-135">
               Packaged snacks, cookies, jams and other food products.
             </p>
 </div>
 </div>
 <!-- Vertical 4 -->
-<div class="bg-surface-canvas rounded-xl overflow-hidden border border-border-subtle shadow-sm flex flex-col group hover:shadow-lg transition-shadow" style="transform: translateY(0px);">
-<div class="h-48 overflow-hidden bg-surface">
-<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Crispy golden snacks and grilled meal portions being prepared in a spotless professional stainless steel kitchen counter with steam rising" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqoiXvYf0CIrhvEAXhi8fGurc3wc_HGhVh3fJn--FQH8bzrBNzx5E9MkAPtuucgLDkYCT3MOnOLxqqBM-_oJcEGABKDNk0qu6tb-6lu0JoIMco-QyKOxBoi92gtHM2AcdH0s9cJXX4Ug66yq7R3vUvcT1NBEZHenTcuhjCq-xm10SFZUQsNaTaC3LkIQGdzbkkMc51JW_4myGHmOHNtyH7CNsLmaMz9pVOVWFiTnMj"/>
+<div class="ui-126 hover-group" style="transform: translateY(0px);">
+<div class="ui-127">
+<img class="ui-128" data-alt="Crispy golden snacks and grilled meal portions being prepared in a spotless professional stainless steel kitchen counter with steam rising" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqoiXvYf0CIrhvEAXhi8fGurc3wc_HGhVh3fJn--FQH8bzrBNzx5E9MkAPtuucgLDkYCT3MOnOLxqqBM-_oJcEGABKDNk0qu6tb-6lu0JoIMco-QyKOxBoi92gtHM2AcdH0s9cJXX4Ug66yq7R3vUvcT1NBEZHenTcuhjCq-xm10SFZUQsNaTaC3LkIQGdzbkkMc51JW_4myGHmOHNtyH7CNsLmaMz9pVOVWFiTnMj"/>
 </div>
-<div class="p-space-lg flex flex-col gap-space-xs flex-1">
-<div class="flex items-center gap-space-xs text-secondary mb-1">
-<span class="material-symbols-outlined text-[18px]">restaurant</span>
-<span class="font-caption text-caption uppercase tracking-wider font-bold">Kitchen Finishing</span>
+<div class="ui-129">
+<div class="ui-130">
+<span class="material-symbols-outlined ui-131">restaurant</span>
+<span class="ui-132">Kitchen Finishing</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-brand-deep-green">Ready-to-Eat &amp; Ready-to-Cook</h3>
-<p class="font-body-sm text-body-sm text-text-muted mt-space-xs">
+<h3 class="ui-133">Ready-to-Eat &amp; Ready-to-Cook</h3>
+<p class="ui-135">
               Food products requiring final preparation, heating, frying, grilling or other finishing processes.
             </p>
 </div>
 </div>
 <!-- Vertical 5 -->
-<a class="bg-surface-canvas rounded-xl overflow-hidden border border-border-subtle shadow-sm flex flex-col md:col-span-2 lg:col-span-2 group hover:shadow-lg transition-shadow no-underline" data-path="partner-with-us" href="partner-with-us.html" aria-label="Talk to our category specialist"><div class="p-space-xl flex flex-col justify-between h-full bg-gradient-to-br from-surface-canvas to-surface-alt">
-<div class="flex flex-col gap-space-xs">
-<div class="flex items-center gap-space-xs text-secondary mb-1">
-<span class="material-symbols-outlined text-[18px]">category</span>
-<span class="font-caption text-caption uppercase tracking-wider font-bold">Custom Feasibility</span>
+<a class="ui-136 hover-group" data-path="partner-with-us" href="partner-with-us.html" aria-label="Talk to our category specialist"><div class="ui-137">
+<div class="ui-45">
+<div class="ui-130">
+<span class="material-symbols-outlined ui-131">category</span>
+<span class="ui-132">Custom Feasibility</span>
 </div>
-<h3 class="font-headline-sm text-headline-sm text-brand-deep-green">Other Suitable Categories</h3>
-<p class="font-body-md text-body-md text-text-muted max-w-xl mt-space-xs">
+<h3 class="ui-133">Other Suitable Categories</h3>
+<p class="ui-138">
                 Additional food and FMCG categories based on storage, handling and fulfilment requirements. Have a unique product? Our engineering team designs custom temperature nodes and workflows.
               </p>
 </div>
-<div class="pt-space-lg mt-space-md flex items-center justify-between"><span class="font-body-sm text-body-sm text-brand-deep-green font-semibold">Talk to our category specialist</span><span class="ws-wwd-corner-arrow w-10 h-10 rounded-full bg-accent-lime flex items-center justify-center text-text-primary hover:bg-[#95DC2B] transition-colors" aria-hidden="true"><span class="material-symbols-outlined text-[20px]">arrow_forward</span></span></div></div></a>
+<div class="ui-139"><span class="ui-140">Talk to our category specialist</span><span class="ws-wwd-corner-arrow ws-wwd-corner-arrow-style-141" aria-hidden="true"><span class="material-symbols-outlined ui-31">arrow_forward</span></span></div></div></a>
 </div>
 </div>
 </section>
 <!-- SECTION: BRAND FAMILY -->
-<section id="brand-family" class="ws-brand-family-section bg-white py-10 sm:py-12 lg:py-14 border-b border-[#E9ECE8] relative overflow-hidden">
-  <div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<section id="brand-family" class="ws-brand-family-section ws-brand-family-section-style">
+  <div class="ws-feature-cards-shell-style">
     
     <!-- Section Header -->
-    <div class="text-center max-w-5xl mx-auto mb-8 sm:mb-10 lg:mb-12">
+    <div class="ui-143">
       <!-- Main Heading -->
-      <h2 class="ws-home-section-title font-extrabold text-[#013125] tracking-tight mb-3">
-        Our Brand Family — <span class="text-[#436900]">13+ Brands.</span> One Network.
+      <h2 class="ws-home-section-title ws-home-section-title-style-89">
+        Our Brand Family — <span class="ui-90">13+ Brands.</span> One Network.
       </h2>
       <!-- Lime Decorative Accent Line -->
-      <div class="w-12 h-1 bg-[#A6F134] rounded-full mx-auto my-3" aria-hidden="true"></div>
+      <div class="ui-91" aria-hidden="true"></div>
       <!-- Description -->
-      <p class="text-sm sm:text-base text-[#414845] max-w-2xl mx-auto leading-relaxed">
+      <p class="ui-144">
         Premium cold brands that trust PropelPad White Stores for sub-zero fulfilment across Mumbai &amp; Thane.
       </p>
     </div>
 
     <!-- 13 Company Logos Container: 2-Row Layout on Desktop, Fluid Grid on Mobile/Tablet -->
     <!-- 12 Company Logos Container: 2-Row Layout on Desktop, Consistent 2-Column Grid on Mobile -->
-    <div class="ws-brand-family-grid grid grid-cols-3 lg:flex lg:flex-wrap items-center justify-center gap-3 sm:gap-4 max-w-[1020px] mx-auto w-full">
+    <div class="ws-brand-family-grid ws-brand-family-grid-style">
       <!-- Brand 01: Amul -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Amul">
-        <img src="assets/brand-logos/amul.png" alt="Amul" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Amul">
+        <img src="assets/brand-logos/amul.png" alt="Amul" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 02: Cadbury -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Cadbury">
-        <img src="assets/brand-logos/cadbury.png" alt="Cadbury" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Cadbury">
+        <img src="assets/brand-logos/cadbury.png" alt="Cadbury" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 03: Havmor -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Havmor">
-        <img src="assets/brand-logos/havmor.png" alt="Havmor" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Havmor">
+        <img src="assets/brand-logos/havmor.png" alt="Havmor" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 04: Kwality Wall's -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Kwality Wall's">
-        <img src="assets/brand-logos/kwality-walls.png" alt="Kwality Wall's" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Kwality Wall's">
+        <img src="assets/brand-logos/kwality-walls.png" alt="Kwality Wall's" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 05: The Brooklyn Creamery -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="The Brooklyn Creamery">
-        <img src="assets/brand-logos/brooklyn-creamery.png" alt="The Brooklyn Creamery" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="The Brooklyn Creamery">
+        <img src="assets/brand-logos/brooklyn-creamery.png" alt="The Brooklyn Creamery" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 06: Häagen-Dazs -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Häagen-Dazs">
-        <img src="assets/brand-logos/haagen-dazs.jpg?v=official-1" alt="Häagen-Dazs" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Häagen-Dazs">
+        <img src="assets/brand-logos/haagen-dazs.jpg?v=official-1" alt="Häagen-Dazs" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 07: Amore -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Amore">
-        <img src="assets/brand-logos/amore.png" alt="Amore" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Amore">
+        <img src="assets/brand-logos/amore.png" alt="Amore" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 08: MouseShack -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="MouseShack">
-        <img src="assets/brand-logos/mouseshack.png" alt="MouseShack" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="MouseShack">
+        <img src="assets/brand-logos/mouseshack.png" alt="MouseShack" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 09: White Cub -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="White Cub">
-        <img src="assets/brand-logos/white-cub.png" alt="White Cub" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="White Cub">
+        <img src="assets/brand-logos/white-cub.png" alt="White Cub" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 10: Go Zero -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="Go Zero">
-        <img src="assets/brand-logos/go-zero.png" alt="Go Zero" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="Go Zero">
+        <img src="assets/brand-logos/go-zero.png" alt="Go Zero" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 11: NOTO -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="NOTO">
-        <img src="assets/brand-logos/noto.png" alt="NOTO" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="NOTO">
+        <img src="assets/brand-logos/noto.png" alt="NOTO" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
       <!-- Brand 12: La Chérie -->
-      <div class="ws-brand-card flex items-center justify-center cursor-pointer group" title="La Chérie">
-        <img src="assets/brand-logos/la-cherie.png" alt="La Chérie" class="ws-brand-logo-img max-h-[64px] sm:max-h-[72px] lg:max-h-[76px] max-w-[88%] w-auto h-auto object-contain select-none transition-transform duration-200" loading="lazy" />
+      <div class="ws-brand-card ws-brand-card-style hover-group" title="La Chérie">
+        <img src="assets/brand-logos/la-cherie.png" alt="La Chérie" class="ws-brand-logo-img ws-brand-logo-img-style" loading="lazy" />
       </div>
     </div>
 
   </div>
 </section>
 <!-- SECTION 7: UNIFIED COMMERCE LAYER -->
-<section id="unified-commerce" class="ws-unified-commerce-section bg-white border-b border-[#E9ECE8] relative overflow-hidden">
-  <div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop w-full">
+<section id="unified-commerce" class="ws-unified-commerce-section ws-unified-commerce-section-style">
+  <div class="ui-149">
     
     <!-- Section Header: Centered Eyebrow, Heading, Description -->
-    <div class="text-center max-w-5xl mx-auto mb-2 sm:mb-3 lg:mb-4">
+    <div class="ui-150">
       <!-- Main Heading -->
-      <h2 class="ws-home-section-title font-extrabold text-[#013125] tracking-tight mb-1">
+      <h2 class="ws-home-section-title ws-home-section-title-style-151">
         Managing cold orders has never been easier.
       </h2>
       <!-- Description -->
-      <p class="text-[11px] sm:text-xs lg:text-[13px] text-[#414845] max-w-xl mx-auto leading-normal">
+      <p class="ui-152">
         One connected commerce system synchronises marketplace demand with inventory management, order processing, reporting and fulfilment operations.
       </p>
     </div>
@@ -6016,9 +8828,9 @@ header .ws-hero-badge {
         <!-- Unified Commerce Layout: Desktop Balanced Composition & Mobile Vertical Flow -->
     
     <!-- DESKTOP COMPOSITION (>= 1024px: Circle centered at exact 50% midpoint, Logos moved further left, Dashboard moved further left) -->
-    <div class="hidden lg:block relative w-full max-w-[1240px] mx-auto select-none py-2">
+    <div class="ui-153">
       <!-- Full-Width SVG with Center Circle at cx=600 (50.0%), Logos at x=60..108, Outgoing line to x=865 -->
-      <svg viewBox="0 0 1200 380" class="w-full h-auto max-w-[1200px] mx-auto overflow-visible select-none" xmlns="http://www.w3.org/2000/svg">
+      <svg viewBox="0 0 1200 380" class="ui-154" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <!-- Text Arcs centered at (390, 190) with R=118.5 (shifted with circle assembly by translate(210,0) -> center at 600,190) -->
           <path id="ws-arc-order" d="M 410.58 73.30 A 118.5 118.5 0 0 1 506.70 169.42" fill="none" />
@@ -6206,85 +9018,85 @@ header .ws-hero-badge {
       </svg>
 
       <!-- Right Column: WhiteStores Out Fulfillment Dashboard (Positioned Further Left at x=870/1200 = 72.5%) -->
-      <div class="absolute left-[72.5%] top-1/2 -translate-y-1/2 w-[26.5%] max-w-[335px] z-10">
+      <div class="ui-155">
         <!-- Fulfillment Dashboard Card -->
-        <div class="bg-white rounded-xl lg:rounded-2xl p-2.5 sm:p-3 lg:p-3.5 border border-[#E9ECE8] shadow-sm flex flex-col gap-1.5 sm:gap-2 hover:shadow-md transition-shadow">
+        <div class="ui-156">
           <!-- Card Header -->
-          <div class="flex items-center justify-between pb-1 lg:pb-1.5 border-b border-[#F0F2EE]">
-            <span class="text-xs sm:text-[13px] font-extrabold text-[#013125]">Your White Store</span>
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] sm:text-[10px] font-bold bg-[#F4FBF6] text-[#013125] border border-[#D1E7DD]">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#82D616] animate-pulse"></span>
+          <div class="ui-157">
+            <span class="ui-158">Your White Store</span>
+            <span class="ui-159">
+              <span class="ui-160"></span>
               Live Synced
             </span>
           </div>
 
           <!-- Status Grid (4 items: 2-cols on desktop) -->
-          <div class="grid grid-cols-2 gap-1 sm:gap-1.5">
+          <div class="ui-161">
             <!-- Inventory Status -->
-            <div class="p-1 sm:p-1.5 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-left">
-              <span class="text-[8.5px] sm:text-[9.5px] font-bold text-[#69736D] uppercase truncate">Cold Inventory</span>
-              <span class="text-[10px] sm:text-[11px] font-bold text-[#013125] flex items-center justify-start gap-0.5 sm:gap-1 mt-0.5 truncate">
-                <span class="material-symbols-outlined text-[11px] sm:text-[13px] text-[#2A9D8F]">ac_unit</span>
+            <div class="ui-162">
+              <span class="ui-163">Cold Inventory</span>
+              <span class="ui-164">
+                <span class="material-symbols-outlined ui-165">ac_unit</span>
                 -18°C Stable
               </span>
             </div>
 
             <!-- Order Processing -->
-            <div class="p-1 sm:p-1.5 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-left">
-              <span class="text-[8.5px] sm:text-[9.5px] font-bold text-[#69736D] uppercase truncate">Order Queue</span>
-              <span class="text-[10px] sm:text-[11px] font-bold text-[#013125] flex items-center justify-start gap-0.5 sm:gap-1 mt-0.5 truncate">
-                <span class="material-symbols-outlined text-[11px] sm:text-[13px] text-[#165B53]">sync_alt</span>
+            <div class="ui-162">
+              <span class="ui-163">Order Queue</span>
+              <span class="ui-164">
+                <span class="material-symbols-outlined ui-166">sync_alt</span>
                 FEFO Auto
               </span>
             </div>
 
             <!-- Pick & Stage -->
-            <div class="p-1 sm:p-1.5 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-left">
-              <span class="text-[8.5px] sm:text-[9.5px] font-bold text-[#69736D] uppercase truncate">Batch Staging</span>
-              <span class="text-[10px] sm:text-[11px] font-bold text-[#013125] flex items-center justify-start gap-0.5 sm:gap-1 mt-0.5 truncate">
-                <span class="material-symbols-outlined text-[11px] sm:text-[13px] text-[#E27D60]">inventory_2</span>
+            <div class="ui-162">
+              <span class="ui-163">Batch Staging</span>
+              <span class="ui-164">
+                <span class="material-symbols-outlined ui-167">inventory_2</span>
                 Pre-Sorted
               </span>
             </div>
 
             <!-- Fast Dispatch Desk -->
-            <div class="p-1 sm:p-1.5 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-left">
-              <span class="text-[8.5px] sm:text-[9.5px] font-bold text-[#69736D] uppercase truncate">Dispatch Desk</span>
-              <span class="text-[10px] sm:text-[11px] font-bold text-[#013125] flex items-center justify-start gap-0.5 sm:gap-1 mt-0.5 truncate">
-                <span class="material-symbols-outlined text-[11px] sm:text-[13px] text-[#013125]">local_shipping</span>
+            <div class="ui-162">
+              <span class="ui-163">Dispatch Desk</span>
+              <span class="ui-164">
+                <span class="material-symbols-outlined ui-168">local_shipping</span>
                 Rider Ready
               </span>
             </div>
           </div>
 
           <!-- Workflow Steps (Pick, Pack, Go) & SLA -->
-          <div class="flex items-center justify-between pt-1 border-t border-[#F0F2EE] gap-2">
-            <div class="grid grid-cols-3 gap-1 flex-1">
-              <div class="py-0.5 rounded bg-[#E8F5F1] text-[#165B53] text-[8.5px] sm:text-[9.5px] font-extrabold text-center">PICK</div>
-              <div class="py-0.5 rounded bg-[#FBEBE7] text-[#E27D60] text-[8.5px] sm:text-[9.5px] font-extrabold text-center">PACK</div>
-              <div class="py-0.5 rounded bg-[#013125] text-[#A6F134] text-[8.5px] sm:text-[9.5px] font-extrabold text-center">GO</div>
+          <div class="ui-169">
+            <div class="ui-170">
+              <div class="ui-171">PICK</div>
+              <div class="ui-172">PACK</div>
+              <div class="ui-173">GO</div>
             </div>
 
-            <div class="flex items-center gap-1 text-[9.5px] sm:text-[10.5px]">
-              <span class="text-[#69736D] hidden sm:inline font-medium">Rider-ready</span>
-              <span class="font-extrabold text-[#013125] bg-[#A6F134]/30 px-1.5 py-0.5 rounded text-[9.5px] sm:text-[10.5px]">~1m 38s</span>
+            <div class="ui-174">
+              <span class="ui-175">Rider-ready</span>
+              <span class="ui-176">~1m 38s</span>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Segment Info Pill (Desktop helper centered below circle at x=600) -->
-      <div id="ws-segment-active-pill" class="mt-1 sm:mt-1.5 text-center text-[9.5px] sm:text-[10.5px] text-[#69736D] bg-[#F8FAF7] border border-[#E9ECE8] rounded-full px-3 py-0.5 max-w-[360px] mx-auto transition-all duration-300 opacity-90 leading-tight">
-        <span class="font-bold text-[#013125]">Connected Backbone:</span> Seamless multi-channel synchronisation
+      <div id="ws-segment-active-pill" class="ui-177">
+        <span class="ui-178">Connected Backbone:</span> Seamless multi-channel synchronisation
       </div>
     </div>
 
     <!-- MOBILE VERTICAL FLOW LAYOUT (< 1024px, completely preserved vertical flow) -->
-    <div class="flex lg:hidden flex-col items-center justify-center w-full gap-4">
+    <div class="ui-179">
       
       <!-- Mobile Vertical Flow Diagram -->
-      <div class="flex flex-col items-center justify-center w-full">
-        <svg viewBox="0 0 340 460" class="w-full h-auto max-w-[350px] overflow-visible select-none mx-auto" xmlns="http://www.w3.org/2000/svg">
+      <div class="ui-180">
+        <svg viewBox="0 0 340 460" class="ui-181" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <!-- Text Arcs centered at (170, 267) with R=94.5 -->
             <path id="ws-arc-order-m" d="M 179.88 173.02 A 94.5 94.5 0 0 1 263.98 257.12" fill="none" />
@@ -6456,60 +9268,60 @@ header .ws-hero-badge {
         </svg>
 
         <!-- Segment Info Pill (Mobile helper) -->
-        <div id="ws-segment-active-pill-mobile" class="mt-1 text-center text-[9.5px] text-[#69736D] bg-[#F8FAF7] border border-[#E9ECE8] rounded-full px-3 py-0.5 max-w-[320px] mx-auto transition-all duration-300 opacity-90 leading-tight">
-          <span class="font-bold text-[#013125]">Connected Backbone:</span> Seamless multi-channel synchronisation
+        <div id="ws-segment-active-pill-mobile" class="ui-182">
+          <span class="ui-178">Connected Backbone:</span> Seamless multi-channel synchronisation
         </div>
       </div>
 
       <!-- Mobile Fulfillment Dashboard Card -->
-      <div class="w-full max-w-[350px] mx-auto">
-        <div class="bg-white rounded-xl p-3 border border-[#E9ECE8] shadow-sm flex flex-col gap-2">
+      <div class="ui-183">
+        <div class="ui-184">
           <!-- Card Header -->
-          <div class="flex items-center justify-between pb-1.5 border-b border-[#F0F2EE]">
-            <span class="text-xs font-extrabold text-[#013125]">Your White Store</span>
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[9px] font-bold bg-[#F4FBF6] text-[#013125] border border-[#D1E7DD]">
-              <span class="w-1.5 h-1.5 rounded-full bg-[#82D616] animate-pulse"></span>
+          <div class="ui-185">
+            <span class="ui-186">Your White Store</span>
+            <span class="ui-187">
+              <span class="ui-160"></span>
               Live Synced
             </span>
           </div>
 
           <!-- Status Grid (4 items: 4-cols on mobile) -->
-          <div class="grid grid-cols-4 gap-1">
-            <div class="p-1 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-center">
-              <span class="text-[8px] font-bold text-[#69736D] uppercase truncate">Cold Inv</span>
-              <span class="text-[9.5px] font-bold text-[#013125] flex items-center justify-center gap-0.5 mt-0.5 truncate">
+          <div class="ui-188">
+            <div class="ui-189">
+              <span class="ui-190">Cold Inv</span>
+              <span class="ui-191">
                 -18°C
               </span>
             </div>
-            <div class="p-1 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-center">
-              <span class="text-[8px] font-bold text-[#69736D] uppercase truncate">Queue</span>
-              <span class="text-[9.5px] font-bold text-[#013125] flex items-center justify-center gap-0.5 mt-0.5 truncate">
+            <div class="ui-189">
+              <span class="ui-190">Queue</span>
+              <span class="ui-191">
                 FEFO
               </span>
             </div>
-            <div class="p-1 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-center">
-              <span class="text-[8px] font-bold text-[#69736D] uppercase truncate">Staging</span>
-              <span class="text-[9.5px] font-bold text-[#013125] flex items-center justify-center gap-0.5 mt-0.5 truncate">
+            <div class="ui-189">
+              <span class="ui-190">Staging</span>
+              <span class="ui-191">
                 Pre-Sorted
               </span>
             </div>
-            <div class="p-1 rounded-lg bg-[#F8FAF7] border border-[#E9ECE8] flex flex-col text-center">
-              <span class="text-[8px] font-bold text-[#69736D] uppercase truncate">Dispatch</span>
-              <span class="text-[9.5px] font-bold text-[#013125] flex items-center justify-center gap-0.5 mt-0.5 truncate">
+            <div class="ui-189">
+              <span class="ui-190">Dispatch</span>
+              <span class="ui-191">
                 Ready
               </span>
             </div>
           </div>
 
           <!-- Workflow Steps (Pick, Pack, Go) & SLA -->
-          <div class="flex items-center justify-between pt-1 border-t border-[#F0F2EE] gap-2">
-            <div class="grid grid-cols-3 gap-1 flex-1">
-              <div class="py-0.5 rounded bg-[#E8F5F1] text-[#165B53] text-[8.5px] font-extrabold text-center">PICK</div>
-              <div class="py-0.5 rounded bg-[#FBEBE7] text-[#E27D60] text-[8.5px] font-extrabold text-center">PACK</div>
-              <div class="py-0.5 rounded bg-[#013125] text-[#A6F134] text-[8.5px] font-extrabold text-center">GO</div>
+          <div class="ui-169">
+            <div class="ui-170">
+              <div class="ui-192">PICK</div>
+              <div class="ui-193">PACK</div>
+              <div class="ui-194">GO</div>
             </div>
-            <div class="flex items-center gap-1 text-[9.5px]">
-              <span class="font-extrabold text-[#013125] bg-[#A6F134]/30 px-1.5 py-0.5 rounded text-[9.5px]">~1m 38s</span>
+            <div class="ui-195">
+              <span class="ui-196">~1m 38s</span>
             </div>
           </div>
         </div>
@@ -6524,7 +9336,7 @@ header .ws-hero-badge {
       const activePillDesktop = document.getElementById('ws-segment-active-pill');
       const activePillMobile = document.getElementById('ws-segment-active-pill-mobile');
       
-      const defaultPillHtml = '<span class="font-bold text-[#013125]">Connected Backbone:</span> Seamless multi-channel synchronisation';
+      const defaultPillHtml = '<span class="ui-178">Connected Backbone:</span> Seamless multi-channel synchronisation';
       
       function activateSegment(title, desc) {
         if (dynamicTextDesktop) {
@@ -6539,8 +9351,8 @@ header .ws-hero-badge {
         }
         [activePillDesktop, activePillMobile].forEach(pill => {
           if (pill) {
-            pill.innerHTML = '<span class="font-bold text-[#013125]">' + title + ':</span> ' + desc;
-            pill.classList.add('border-[#A6F134]', 'bg-[#F4FBF6]');
+            pill.innerHTML = '<span class="ui-178">' + title + ':</span> ' + desc;
+            pill.classList.add('pill-active');
           }
         });
       }
@@ -6559,7 +9371,7 @@ header .ws-hero-badge {
         [activePillDesktop, activePillMobile].forEach(pill => {
           if (pill) {
             pill.innerHTML = defaultPillHtml;
-            pill.classList.remove('border-[#A6F134]', 'bg-[#F4FBF6]');
+            pill.classList.remove('pill-active');
           }
         });
       }
@@ -6592,18 +9404,18 @@ header .ws-hero-badge {
   </script>
 </section>
 <!-- SECTION 9: FINAL CTA BANNER (Clean White Background, Compact & Centered) -->
-<section class="ws-final-cta-section bg-surface-canvas py-12 sm:py-14 lg:py-16 border-t border-border-subtle relative">
-  <div class="max-w-[1280px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop text-center flex flex-col items-center gap-4 sm:gap-5">
-    <div class="w-10 h-0.5 bg-accent-lime rounded-full mx-auto" aria-hidden="true"></div>
-    <h2 class="ws-home-section-title font-display-hero font-extrabold text-brand-deep-green tracking-tight">
+<section class="ws-final-cta-section ws-final-cta-section-style">
+  <div class="ui-198">
+    <div class="ui-199" aria-hidden="true"></div>
+    <h2 class="ws-home-section-title ws-home-section-title-style">
       Let's build better operations together.
     </h2>
-    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-2 w-full sm:w-auto">
-      <a class="ws-hero-btn-primary inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-sm font-bold shadow-md transition-all duration-200 group" data-path="partner-with-us" href="partner-with-us.html">
+    <div class="ui-200">
+      <a class="ws-hero-btn-primary ws-hero-btn-primary-style-201 hover-group" data-path="partner-with-us" href="partner-with-us.html">
         <span>Let's Talk</span>
-        <span class="material-symbols-outlined text-[18px] transition-transform duration-200 group-hover:translate-x-1">arrow_forward</span>
+        <span class="material-symbols-outlined ui-202">arrow_forward</span>
       </a>
-      <a class="ws-hero-btn-secondary inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full text-sm font-bold shadow-sm transition-all duration-200" data-path="about-us" href="about-us.html">
+      <a class="ws-hero-btn-secondary ws-hero-btn-secondary-style" data-path="about-us" href="about-us.html">
         <span>Learn More About Our Team</span>
       </a>
     </div>
@@ -6613,7 +9425,7 @@ header .ws-hero-badge {
 <script>
   document.addEventListener('DOMContentLoaded', () => {
     // Quick micro-interactions for service cards hover feedback
-    const cards = document.querySelectorAll('.group');
+    const cards = document.querySelectorAll('.hover-group');
     cards.forEach(card => {
       card.addEventListener('mouseenter', () => {
         card.style.transform = 'translateY(-2px)';
@@ -6627,13 +9439,13 @@ header .ws-hero-badge {
        FOOD-COMMERCE CAPABILITIES SHOWCASE STRIP (Immediately above footer)
        ========================================================================== -->
   <section aria-label="Food Commerce Infrastructure Capabilities" class="ws-brand-strip">
-    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="ui-204">
       <div class="ws-brand-strip-inner">
         
         <!-- Left Introductory Text (Stationary) -->
         <div class="ws-brand-text">
-          <p class="text-[11px] md:text-xs font-extrabold text-[#69736D] uppercase tracking-wider mb-0.5">DIFFERENT FLAVOURS. ONE NETWORK.</p>
-          <p class="text-sm md:text-[15px] font-bold text-[#013125] tracking-tight whitespace-nowrap">Infrastructure that powers food businesses.</p>
+          <p class="ui-205">DIFFERENT FLAVOURS. ONE NETWORK.</p>
+          <p class="ui-206">Infrastructure that powers food businesses.</p>
         </div>
 
         <!-- Right Continuous Moving Capabilities Marquee -->
@@ -6727,65 +9539,65 @@ header .ws-hero-badge {
     </div>
   </section>
 
-<footer class="ws-footer w-full bg-[#01281e] text-white border-t border-white/15">
-    <div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<footer class="ws-footer ws-footer-style">
+    <div class="ui-204">
       <!-- Main 4-Column Grid -->
-      <div class="ws-footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 items-start">
+      <div class="ws-footer-grid ws-footer-grid-style">
         
         <!-- COLUMN 1: Brand (4 cols on lg ~ 1.33fr) -->
-        <div class="lg:col-span-4 flex flex-col items-start gap-2">
-          <a class="inline-block focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A6F134] rounded" data-path="home" href="index.html">
-            <img alt="WhiteStores" class="ws-footer-logo h-11 md:h-12 w-auto object-contain block" src="assets/whitestores-logo-footer.jpg"/>
+        <div class="ui-209">
+          <a class="ui-210" data-path="home" href="index.html">
+            <img alt="WhiteStores" class="ws-footer-logo ws-footer-logo-style" src="assets/whitestores-logo-footer.jpg"/>
           </a>
-          <p class="text-sm font-bold text-[#A6F134] ws-footer-lime leading-snug">Your Brand. Our Infrastructure. Your Growth.</p>
-          <p class="text-xs text-white/70 leading-relaxed max-w-sm">
+          <p class="ws-footer-lime ws-footer-lime-style">Your Brand. Our Infrastructure. Your Growth.</p>
+          <p class="ui-213">
             Food-commerce infrastructure and operations for growing brands across ambient, chilled, and automated network nodes.
           </p>
-          <div class="pt-1">
-            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-white/80 text-[11px] font-medium tracking-wide">
+          <div class="ui-214">
+            <span class="ui-215">
               By PropelPad Business Solutions Private Limited
             </span>
           </div>
         </div>
 
         <!-- COLUMN 2: Explore (2 cols on lg ~ 1fr) -->
-        <div class="ws-footer-explore lg:col-span-2 flex flex-col items-start gap-2.5">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-[#A6F134] ws-footer-lime">Explore</h4>
-          <ul class="flex flex-col gap-2 text-xs text-white/75">
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="home" href="index.html">Home</a></li>
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="about-us" href="about-us.html">About Us</a></li>
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="our-network" href="our-network.html">Our Network</a></li>
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="partner-with-us" href="partner-with-us.html">Partner With Us</a></li>
+        <div class="ws-footer-explore ws-footer-explore-style">
+          <h4 class="ws-footer-lime ws-footer-lime-style-217">Explore</h4>
+          <ul class="ui-218">
+            <li><a class="ui-219" data-path="home" href="index.html">Home</a></li>
+            <li><a class="ui-219" data-path="about-us" href="about-us.html">About Us</a></li>
+            <li><a class="ui-219" data-path="our-network" href="our-network.html">Our Network</a></li>
+            <li><a class="ui-219" data-path="partner-with-us" href="partner-with-us.html">Partner With Us</a></li>
           </ul>
         </div>
 
         <!-- COLUMN 3: Solutions (3 cols on lg ~ 1.25fr) -->
-        <div class="lg:col-span-3 flex flex-col items-start gap-2.5">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-[#A6F134] ws-footer-lime">Solutions</h4>
-          <ul class="flex flex-col gap-2 text-xs text-white/75">
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="storage-and-distribution" href="storage-distribution.html">Storage &amp; Distribution</a></li>
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="commerce-operations" href="commerce-operations.html">Commerce Operations</a></li>
-            <li><a class="hover:text-[#A6F134] transition-colors" data-path="quick-kitchen" href="quick-kitchen.html">Quick Kitchen</a></li>
+        <div class="ui-220">
+          <h4 class="ws-footer-lime ws-footer-lime-style-217">Solutions</h4>
+          <ul class="ui-218">
+            <li><a class="ui-219" data-path="storage-and-distribution" href="storage-distribution.html">Storage &amp; Distribution</a></li>
+            <li><a class="ui-219" data-path="commerce-operations" href="commerce-operations.html">Commerce Operations</a></li>
+            <li><a class="ui-219" data-path="quick-kitchen" href="quick-kitchen.html">Quick Kitchen</a></li>
           </ul>
         </div>
 
         <!-- COLUMN 4: Connect (3 cols on lg ~ 1.25fr) -->
-        <div class="lg:col-span-3 flex flex-col items-start gap-2.5 w-full">
-          <h4 class="text-xs font-bold uppercase tracking-widest text-[#A6F134] ws-footer-lime">Connect</h4>
-          <ul class="flex flex-col gap-2.5 text-xs text-white/75 w-full">
-            <li class="flex items-center gap-2">
-              <span class="material-symbols-outlined text-[16px] text-[#A6F134] ws-footer-lime shrink-0">mail</span>
-              <a class="hover:text-[#A6F134] transition-colors whitespace-nowrap" href="mailto:hello@whitestores.in">hello@whitestores.in</a>
+        <div class="ui-221">
+          <h4 class="ws-footer-lime ws-footer-lime-style-217">Connect</h4>
+          <ul class="ui-222">
+            <li class="ui-223">
+              <span class="material-symbols-outlined ws-footer-lime ws-footer-lime-style-224">mail</span>
+              <a class="ui-225" href="mailto:hello@whitestores.in">hello@whitestores.in</a>
             </li>
-            <li class="flex items-center gap-2">
-              <span class="material-symbols-outlined text-[16px] text-[#A6F134] ws-footer-lime shrink-0">call</span>
-              <a class="hover:text-[#A6F134] transition-colors whitespace-nowrap" href="tel:+9172018127706">+91 72018 127706</a>
+            <li class="ui-223">
+              <span class="material-symbols-outlined ws-footer-lime ws-footer-lime-style-224">call</span>
+              <a class="ui-225" href="tel:+9172018127706">+91 72018 127706</a>
             </li>
-            <li class="flex items-center gap-2">
-              <span class="material-symbols-outlined text-[16px] text-[#A6F134] ws-footer-lime shrink-0">share</span>
-              <a class="hover:text-[#A6F134] transition-colors whitespace-nowrap" href="#" rel="noopener noreferrer" target="_blank">LinkedIn Official</a>
+            <li class="ui-223">
+              <span class="material-symbols-outlined ws-footer-lime ws-footer-lime-style-224">share</span>
+              <a class="ui-225" href="#" rel="noopener noreferrer" target="_blank">LinkedIn Official</a>
             </li>
-            <li class="pt-1 text-xs text-white/75 leading-relaxed">
+            <li class="ui-226">
               Office no. 605, Chirag Infotech, Road no. 16Z, Ambica Nagar, Wagle Industrial Estate Thane West, Thane, Maharashtra 400604
             </li>
           </ul>
@@ -6794,8 +9606,8 @@ header .ws-hero-badge {
       </div>
 
       <!-- Copyright Section -->
-      <div class="pt-3.5 pb-0 text-center">
-        <p class="text-xs text-white/60">
+      <div class="ui-227">
+        <p class="ui-228">
           &copy; WhiteStores is a brand of PropelPad Business Solutions Private Limited. All rights reserved.
         </p>
       </div>
@@ -6805,11 +9617,11 @@ header .ws-hero-badge {
 <div aria-hidden="true" aria-label="Mobile Navigation" class="ws-mobile-drawer" id="ws-mobile-drawer" role="dialog" aria-modal="true">
   <!-- Mobile Header -->
   <div class="ws-mobile-header">
-    <a aria-label="WhiteStores Home" class="focus:outline-none" href="index.html">
+    <a aria-label="WhiteStores Home" class="ui-229" href="index.html">
       <img alt="WhiteStores" class="ws-mobile-logo" src="assets/whitestores-logo.png?v=ws-new-logo-2026"/>
     </a>
     <button aria-label="Close navigation" class="ws-close-btn" id="ws-close-menu" type="button">
-      <span class="material-symbols-outlined text-[24px]">close</span>
+      <span class="material-symbols-outlined ui-230">close</span>
     </button>
   </div>
 
@@ -6827,25 +9639,25 @@ header .ws-hero-badge {
       <!-- 2. Solutions Accordion -->
       <div class="ws-nav-item ws-solutions-item">
         <div class="ws-solutions-row">
-          <a class="ws-link ws-solutions-link " href="solutions.html">
+          <a class="ws-link ws-solutions-link" href="solutions.html">
             <span>Solutions</span>
           </a>
-          <button aria-controls="ws-solutions-submenu" aria-expanded="false" aria-label="Toggle Solutions submenu" class="ws-submenu-toggle " id="ws-solutions-toggle" type="button">
+          <button aria-controls="ws-solutions-submenu" aria-expanded="false" aria-label="Toggle Solutions submenu" class="ws-submenu-toggle" id="ws-solutions-toggle" type="button">
             <span class="material-symbols-outlined ws-chevron-icon">expand_more</span>
           </button>
         </div>
         
         <!-- Vertical Submenu Rows -->
-        <div class="ws-submenu " id="ws-solutions-submenu">
-<a class="ws-sublink " href="commerce-operations.html">
+        <div class="ws-submenu" id="ws-solutions-submenu">
+<a class="ws-sublink" href="commerce-operations.html">
             <span class="ws-sublink-dot"></span>
             <span>Commerce Operations</span>
           </a>
-<a class="ws-sublink " href="quick-kitchen.html">
+<a class="ws-sublink" href="quick-kitchen.html">
             <span class="ws-sublink-dot"></span>
             <span>Quick Kitchen</span>
           </a>
-<a class="ws-sublink " href="storage-distribution.html">
+<a class="ws-sublink" href="storage-distribution.html">
             <span class="ws-sublink-dot"></span>
             <span>Storage &amp; Distribution</span>
           </a>
@@ -6854,7 +9666,7 @@ header .ws-hero-badge {
 
       <!-- 3. Our Network -->
       <div class="ws-nav-item">
-        <a class="ws-link " href="our-network.html">
+        <a class="ws-link" href="our-network.html">
           <span>Our Network</span>
           
         </a>
@@ -6862,7 +9674,7 @@ header .ws-hero-badge {
 
       <!-- 4. About Us -->
       <div class="ws-nav-item">
-        <a class="ws-link " href="about-us.html">
+        <a class="ws-link" href="about-us.html">
           <span>About Us</span>
           
         </a>
@@ -6874,7 +9686,7 @@ header .ws-hero-badge {
     <div class="ws-mobile-partner-wrap">
       <a class="ws-mobile-cta" href="partner-with-us.html">
         <span>Partner With Us</span>
-        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+        <span class="material-symbols-outlined ui-131">arrow_forward</span>
       </a>
     </div>
   </div>
