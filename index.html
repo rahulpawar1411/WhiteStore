@@ -4109,13 +4109,23 @@ body.ws-menu-locked {
 
   width: 170px;
 
-  display: flex;
+  display: none;
 
   align-items: center;
 
   justify-content: flex-end;
 
   flex-shrink: 0;
+
+}
+
+@media (min-width: 1024px) {
+
+  .ws-nav-col-right {
+
+    display: flex;
+
+  }
 
 }
 
@@ -6521,6 +6531,114 @@ a.ws-wwd-card:focus-visible {
   }
 }
 
+.ws-hero-kicker,
+.ws-hero-headline {
+  display: block;
+}
+
+.ws-hero-home h1.ws-hero-title .ws-hero-kicker,
+.ws-hero-home h1.ws-hero-title .ws-hero-headline {
+  color: #013125 !important;
+}
+
+.ws-hero-home h1.ws-hero-title .ws-hero-headline .ui-13 {
+  color: #436900 !important;
+}
+
+/* Homepage mobile hero: fill the screen under the header and restyle the headline */
+@media (max-width: 639px) {
+  section.ws-hero.ws-hero-home.ws-hero-full-viewport {
+    min-height: calc(100svh - var(--ws-nav-height, 68px)) !important;
+    min-height: calc(100dvh - var(--ws-nav-height, 68px)) !important;
+    padding-top: 1.15rem !important;
+    padding-bottom: 1.35rem !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .ws-hero-home .ws-hero-content {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+
+  .ws-hero-home .ws-hero-content,
+  .ws-hero-home .ui-11,
+  .ws-hero-home .ws-hero-desc-wrap {
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+
+  .ws-hero-home .ui-11 {
+    gap: 1rem !important;
+  }
+
+  .ws-hero-home h1.ws-hero-title {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: left !important;
+  }
+
+  .ws-hero-home h1.ws-hero-title .ws-hero-kicker,
+  .ws-hero-home h1.ws-hero-title .ws-hero-headline {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #013125 !important;
+    font-family: Manrope, sans-serif !important;
+    font-size: clamp(2.15rem, 9vw, 2.5rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.025em !important;
+    text-align: left !important;
+    text-transform: none;
+    text-wrap: balance;
+  }
+
+  .ws-hero-home h1.ws-hero-title .ws-hero-headline .ui-13 {
+    position: relative;
+    display: inline;
+    color: #436900 !important;
+    background: none;
+    text-decoration: none;
+  }
+
+  .ws-hero-home h1.ws-hero-title .ws-hero-headline .ui-13::after {
+    content: none;
+  }
+
+  .ws-hero-home .ui-14 {
+    display: block !important;
+    width: 2.75rem;
+    height: 0.25rem;
+    margin: 0.15rem 0 0;
+    border-radius: 9999px;
+    background-color: #A6F134 !important;
+  }
+
+  .ws-hero-home .ws-hero-desc,
+  .ws-hero-home p.ws-hero-desc {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    max-width: 22rem !important;
+    text-align: left !important;
+    font-size: 1rem !important;
+    line-height: 1.55 !important;
+    color: #69736D !important;
+  }
+
+  .ws-hero-home .ws-hero-actions {
+    width: 100%;
+    align-items: stretch !important;
+  }
+}
+
 
 /* ==========================================================================
    HOMEPAGE: FEATURE CARDS — mobile infinite horizontal marquee
@@ -7263,6 +7381,15 @@ header .ws-hero-badge {
   margin-left: auto !important;
   margin-right: auto !important;
   text-align: center !important;
+}
+
+@media (max-width: 639px) {
+  .ws-hero-home .ws-hero-content h1.ws-hero-title,
+  .ws-hero-home .ws-hero-content p.ws-hero-desc {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    text-align: left !important;
+  }
 }
 
 @media (min-width: 640px) and (max-width: 1023px) {
@@ -8154,8 +8281,8 @@ header .ws-hero-badge {
       
       <!-- Main Heading -->
       <h1 class="ws-hero-title ws-hero-title-style">
-        Why White?<br>
-        Because Good Food Needs a <span class="ui-13">Clean Start.</span>
+        <span class="ws-hero-kicker">Why White?</span>
+        <span class="ws-hero-headline">Because Good Food Needs a <span class="ui-13">Clean Start.</span></span>
       </h1>
 
       <!-- Luminous Accent Line -->

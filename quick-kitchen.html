@@ -2943,13 +2943,23 @@ body.ws-menu-locked {
 
   width: 170px;
 
-  display: flex;
+  display: none;
 
   align-items: center;
 
   justify-content: flex-end;
 
   flex-shrink: 0;
+
+}
+
+@media (min-width: 1024px) {
+
+  .ws-nav-col-right {
+
+    display: flex;
+
+  }
 
 }
 
@@ -6914,6 +6924,100 @@ header .ws-hero-badge {
   justify-content: space-between;
 }
 
+
+/* Mobile hero: full screen, left-aligned heading, accent color, single lime bar */
+@media (max-width: 639px) {
+  section.ws-hero.ws-hero-kitchen {
+    min-height: calc(100svh - var(--ws-nav-height, 68px)) !important;
+    min-height: calc(100dvh - var(--ws-nav-height, 68px)) !important;
+    padding-top: 1.15rem !important;
+    padding-bottom: 1.35rem !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content,
+  section.ws-hero.ws-hero-kitchen .ws-hero-content > div {
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content > div {
+    gap: 1rem !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content h1.ws-hero-title {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    color: #013125 !important;
+    font-family: Manrope, sans-serif !important;
+    font-size: clamp(2.15rem, 9vw, 2.5rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.025em !important;
+    text-align: left !important;
+    text-transform: none;
+    text-wrap: balance;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content h1.ws-hero-title .ui-13 {
+    color: #436900 !important;
+    background: none !important;
+    text-decoration: none !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content h1.ws-hero-title .ui-13::after {
+    content: none;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content h1.ws-hero-title + .ui-14 {
+    display: block !important;
+    width: 2.75rem !important;
+    height: 0.25rem !important;
+    margin: 0.15rem 0 0 !important;
+    align-self: flex-start !important;
+    border-radius: 9999px;
+    background-color: #A6F134 !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-content p.ws-hero-desc,
+  section.ws-hero.ws-hero-kitchen .ws-hero-content p.ws-hero-subtext {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    max-width: 100% !important;
+    text-align: left !important;
+    font-size: 1rem !important;
+    line-height: 1.55 !important;
+    color: #69736D !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-actions,
+  section.ws-hero.ws-hero-kitchen .ws-solutions-hero-actions {
+    width: 100%;
+    align-items: stretch !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-hero-feature-pill {
+    align-self: flex-start !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+  }
+
+  section.ws-hero.ws-hero-kitchen .ws-partner-onboarding-badge,
+  section.ws-hero.ws-hero-kitchen .ws-partner-onboarding-badge > div {
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+    width: 100%;
+  }
+}
 </style>
 </head><body class="ui-1"><header class="ws-navbar">
   <div class="ws-navbar-container">
