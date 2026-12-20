@@ -7946,6 +7946,23 @@ html.ws-preloading .ws-preloader {
   touch-action: none;
 }
 
+/* WhiteStores + PropelPad logos side by side */
+.ws-preloader-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+}
+.ws-preloader-logo.ws-preloader-logo-main { width: min(190px, 36vw); }
+.ws-preloader-logo.ws-preloader-logo-partner { width: min(215px, 40vw); animation-delay: 0.12s, 1.02s; }
+.ws-preloader-divider {
+  flex: 0 0 auto;
+  width: 1px;
+  height: clamp(32px, 9vw, 46px);
+  background: #D9DED6;
+  border-radius: 1px;
+  animation: wsPreloaderLogoIn 0.9s cubic-bezier(0.22, 0.7, 0.2, 1) 0.06s both;
+}
 /* Hold the hero entrance until the loading screen is gone */
 html.ws-preloading .ws-hero .ws-hero-content * {
   animation-play-state: paused !important;
@@ -8068,7 +8085,11 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
 </head><body class="ui-2">
 <div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
   <div class="ws-preloader-inner">
-    <img class="ws-preloader-logo" src="assets/whitestores-logo.png?v=ws-new-logo-2026" alt="WhiteStores" width="883" height="282"/>
+    <div class="ws-preloader-logos">
+      <img class="ws-preloader-logo ws-preloader-logo-main" src="assets/whitestores-logo.png?v=ws-new-logo-2026" alt="WhiteStores" width="883" height="282"/>
+      <span class="ws-preloader-divider" aria-hidden="true"></span>
+      <img class="ws-preloader-logo ws-preloader-logo-partner" src="assets/logos/propelpad-logo.png" alt="PropelPad" width="1361" height="327"/>
+    </div>
     <div class="ws-preloader-bar" aria-hidden="true"><span></span></div>
   </div>
 </div>
@@ -8079,8 +8100,8 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
   if (!el) return;
   if (!root.classList.contains('ws-preloading')) { el.parentNode.removeChild(el); return; }
 
-  var MIN_VISIBLE = 1000;  // keep the logo on screen long enough to register
-  var MAX_VISIBLE = 5000;  // never block the site longer than this
+  var MIN_VISIBLE = 0;     // no fixed minimum: hide as soon as the page content has loaded
+  var MAX_VISIBLE = 15000; // safety limit: if content is still loading, wait for it up to this long
   var startedAt = Date.now();
   var finished = false;
 
