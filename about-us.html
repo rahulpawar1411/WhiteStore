@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 
 <html class="ui-1" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>WhiteStores | About Us</title><meta name="description" content="WhiteStores is the food-commerce infrastructure and operations brand of PropelPad Business Solutions Private Limited."/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link rel="icon" href="favicon.ico?v=5" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png?v=5">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16.png?v=5">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png?v=5">
+<meta name="theme-color" content="#FFFFFF">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
 @layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } 
 </style><style id="ws-plain-css">
@@ -7320,6 +7325,7 @@ html.ws-preloading .ws-preloader.is-hiding {
 html.ws-preloading {
   overflow: hidden !important;
   scrollbar-gutter: stable;
+  background: #ffffff; /* gutter strip matches the white loading screen */
 }
 html.ws-preloading body {
   overflow: hidden !important;
@@ -7464,6 +7470,21 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
 .ws-hero-content p.ws-hero-desc + p.ws-hero-subtext {
   margin-top: -0.625rem !important;
 }
+</style>
+<style id="ws-facility-compact-css">
+/* Compact "Facility Cluster Preview" card */
+.ui-91 { gap: .625rem; padding: .875rem; }
+.ui-91 > .ui-92 { padding-bottom: .5rem; }
+.ui-91 .ui-97 { font-size: .6875rem; letter-spacing: .04em; }
+.ui-91 .ws-editorial-label { font-size: .625rem !important; letter-spacing: .08em !important; gap: .375rem !important; }
+.ui-91 .ws-facility-canvas { min-height: 240px; padding: .25rem; }
+.ui-91 .ws-facility-canvas svg.ui-101 { max-height: 230px; }
+.ui-91 .ui-102 { padding: .5rem; }
+.ui-91 .ws-facility-node-pill-style { padding: .25rem .5rem; }
+.ui-91 .ws-facility-node-pill-style-109 { padding: .25rem .625rem; }
+.ui-91 .ui-114 { gap: .5rem; padding-top: 0; }
+.ui-91 .ui-115 { font-size: .6875rem; line-height: 1rem; }
+.ui-91 .ui-116 { font-size: .6875rem; line-height: 1.3; }
 </style>
 </head>
 <body class="ui-2">
@@ -7853,6 +7874,78 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
 </div>
 </div>
 </section>
+<!-- 4B. SECTION – LEADERS AND TEAMS (commented out for now; remove this comment wrapper to show it again)
+<style id="ws-team-css">
+.ws-team { background:#ffffff; padding:4rem 0; border-bottom:1px solid #E9ECE8; }
+.ws-team-inner { max-width:80rem; margin:0 auto; padding:0 1.25rem; }
+.ws-team-head { max-width:42rem; margin-bottom:2rem; }
+.ws-team-kicker { display:inline-block; margin-bottom:.5rem; font:700 .75rem/1 Manrope,sans-serif; letter-spacing:.12em; text-transform:uppercase; color:#436900; }
+.ws-team-title { font:700 2rem/1.2 Manrope,sans-serif; letter-spacing:-.02em; color:#013125; }
+.ws-team-sub { margin-top:.5rem; font:400 1rem/1.55 Manrope,sans-serif; color:#69736D; }
+.ws-team-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.ws-team-card { background:#F6F7F3; border:1px solid #E9ECE8; border-radius:1rem; padding:1rem; transition:box-shadow .2s ease, transform .2s ease; }
+.ws-team-card:hover { box-shadow:0 8px 24px -8px rgba(1,49,37,.15); transform:translateY(-2px); }
+.ws-team-photo { position:relative; overflow:hidden; width:100%; height:7.5rem; margin-bottom:.875rem; border-radius:.75rem; background:linear-gradient(135deg,#E9ECE8,#F6F7F3); display:flex; align-items:center; justify-content:center; color:#013125; }
+.ws-team-photo .material-symbols-outlined { font-size:40px; opacity:.55; }
+.ws-team-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.ws-team-name { font:700 1.0625rem/1.3 Manrope,sans-serif; color:#252C29; }
+.ws-team-role { margin-top:.125rem; font:600 .8125rem/1.4 Manrope,sans-serif; color:#436900; }
+.ws-team-bio { margin-top:.5rem; font:400 .8125rem/1.5 Manrope,sans-serif; color:#69736D; }
+.ws-team-linkedin { display:inline-flex; align-items:center; justify-content:center; width:2rem; height:2rem; margin-top:.75rem; border-radius:.5rem; background:#ffffff; border:1px solid #E9ECE8; color:#0A66C2; transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease; }
+.ws-team-linkedin:hover, .ws-team-linkedin:focus-visible { background:#0A66C2; border-color:#0A66C2; color:#ffffff; transform:translateY(-1px); outline:none; }.ws-team-subhead { margin:2.5rem 0 1rem; font:700 1.25rem/1.3 Manrope,sans-serif; color:#013125; }
+.ws-team-groups { display:grid; grid-template-columns:repeat(1,minmax(0,1fr)); gap:1rem; }
+.ws-team-group { display:flex; align-items:flex-start; gap:.875rem; background:#ffffff; border:1px solid #E9ECE8; border-radius:1rem; padding:1.125rem; }
+.ws-team-group-icon { display:flex; flex:0 0 auto; width:2.5rem; height:2.5rem; align-items:center; justify-content:center; border-radius:.5rem; background:#F6F7F3; color:#013125; }
+.ws-team-group h4 { font:700 1rem/1.35 Manrope,sans-serif; color:#252C29; }
+.ws-team-group p { margin-top:.25rem; font:400 .8125rem/1.5 Manrope,sans-serif; color:#69736D; }
+@media (min-width:768px) { .ws-team-photo { height:9rem; } .ws-team { padding:5rem 0; } .ws-team-title { font-size:2.25rem; } .ws-team-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.25rem; } .ws-team-groups { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:420px) { .ws-team-grid { grid-template-columns:1fr; } }
+</style>
+<section class="ws-team" id="team">
+<div class="ws-team-inner">
+<div class="ws-team-head">
+<h2 class="ws-team-title">Leaders and teams behind WhiteStores.</h2>
+<p class="ws-team-sub">Experienced leadership and trained operations teams who run every facility, order and dispatch.</p>
+</div>
+<div class="ws-team-grid">
+<article class="ws-team-card">
+<div class="ws-team-photo" aria-hidden="true"><span class="material-symbols-outlined">person</span></div>
+<h3 class="ws-team-name">Leader Name</h3>
+<p class="ws-team-role">Founder &amp; Director</p>
+<a class="ws-team-linkedin" href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="Founder and Director on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+<p class="ws-team-bio">Short line about experience and focus area.</p>
+</article>
+<article class="ws-team-card">
+<div class="ws-team-photo" aria-hidden="true"><span class="material-symbols-outlined">person</span></div>
+<h3 class="ws-team-name">Leader Name</h3>
+<p class="ws-team-role">Head of Operations</p>
+<a class="ws-team-linkedin" href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="Head of Operations on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+<p class="ws-team-bio">Short line about experience and focus area.</p>
+</article>
+<article class="ws-team-card">
+<div class="ws-team-photo" aria-hidden="true"><span class="material-symbols-outlined">person</span></div>
+<h3 class="ws-team-name">Leader Name</h3>
+<p class="ws-team-role">Head of Supply Chain</p>
+<a class="ws-team-linkedin" href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="Head of Supply Chain on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+<p class="ws-team-bio">Short line about experience and focus area.</p>
+</article>
+<article class="ws-team-card">
+<div class="ws-team-photo" aria-hidden="true"><span class="material-symbols-outlined">person</span></div>
+<h3 class="ws-team-name">Leader Name</h3>
+<p class="ws-team-role">Head of Quick Kitchen</p>
+<a class="ws-team-linkedin" href="https://www.linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="Head of Quick Kitchen on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+<p class="ws-team-bio">Short line about experience and focus area.</p>
+</article>
+</div>
+<h3 class="ws-team-subhead">Teams on the ground</h3>
+<div class="ws-team-groups">
+<div class="ws-team-group"><span class="ws-team-group-icon"><span class="material-symbols-outlined">ac_unit</span></span><div><h4>Storage &amp; Cold Chain Team</h4><p>Inward checks, temperature logging and inventory rotation across every facility.</p></div></div>
+<div class="ws-team-group"><span class="ws-team-group-icon"><span class="material-symbols-outlined">conveyor_belt</span></span><div><h4>Commerce Operations Team</h4><p>Order handling, packing and courier handover across Swiggy, Zomato, Ownly and D2C.</p></div></div>
+<div class="ws-team-group"><span class="ws-team-group-icon"><span class="material-symbols-outlined">skillet</span></span><div><h4>Quick Kitchen Team</h4><p>Brand-SOP based preparation, finishing and hygiene-compliant kitchen execution.</p></div></div>
+</div>
+</div>
+</section>
+-->
 <!-- 5. SECTION – NETWORK FOOTPRINT -->
 <section class="ui-81">
 <div class="ui-82">
