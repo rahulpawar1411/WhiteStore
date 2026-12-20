@@ -1,7 +1,6 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>WhiteStores – Partner With Us</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>WhiteStores – Partner With Us</title><meta name="description" content="Tell WhiteStores what you need - storage, commerce operations or kitchen support - and our team will get in touch."/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
 @layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}
 </style><style id="ws-plain-css">
 /* WhiteStores normal CSS */
@@ -6262,6 +6261,11 @@ header .ws-hero-badge {
 }
 
 /* Floating Active Location Card on Map */
+.ws-map-float-card[hidden],
+.ws-network-map-section .ws-map-float-card[hidden] {
+  display: none !important;
+}
+
 .ws-map-float-card {
   position: absolute;
   bottom: 1rem;
@@ -6299,6 +6303,18 @@ header .ws-hero-badge {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+}
+
+/* City headings in the default "all stores" list */
+.ws-loc-group {
+  padding: 0.6rem 0.9rem 0.25rem;
+  font-family: Manrope, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #69736D;
+  list-style: none;
 }
 
 .ws-loc-item {
@@ -6561,7 +6577,199 @@ header .ws-hero-badge {
   }
 }
 </style>
-</head><body class="ui-1" data-mode="connect"><header class="ws-navbar">
+<style id="ws-scroll-reveal-css">
+/* Scroll reveal: content rises from the bottom as each section enters the viewport */
+.ws-js .ws-reveal {
+  opacity: 0;
+  transform: translate3d(0, 36px, 0);
+  transition: opacity 0.8s cubic-bezier(0.22, 0.7, 0.2, 1), transform 0.8s cubic-bezier(0.22, 0.7, 0.2, 1);
+  transition-delay: var(--ws-reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+/* No fade-out flash: transitions only switch on once the hidden state has been applied */
+.ws-js .ws-reveal:not(.ws-reveal-ready):not(.ws-reveal-in) {
+  transition: none;
+}
+
+.ws-js .ws-reveal.ws-reveal-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Hero entrance on page load (plays once, leaves no residual styles) */
+@keyframes wsHeroRise {
+  from { opacity: 0; transform: translate3d(0, 28px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.ws-hero .ws-hero-content > div > * {
+  animation: wsHeroRise 0.9s cubic-bezier(0.22, 0.7, 0.2, 1) backwards;
+}
+.ws-hero .ws-hero-content > div > :nth-child(2) { animation-delay: 0.12s; }
+.ws-hero .ws-hero-content > div > :nth-child(3) { animation-delay: 0.24s; }
+.ws-hero .ws-hero-content > div > :nth-child(4) { animation-delay: 0.36s; }
+.ws-hero .ws-hero-content > div > :nth-child(5) { animation-delay: 0.46s; }
+.ws-hero .ws-hero-content > div > :nth-child(n+6) { animation-delay: 0.56s; }
+
+@media (max-width: 639px) {
+  .ws-js .ws-reveal { transform: translate3d(0, 26px, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-js .ws-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .ws-hero .ws-hero-content > div > * {
+    animation: none !important;
+  }
+}
+</style>
+<script>document.documentElement.classList.add('ws-js');</script>
+<style id="ws-preloader-css">
+/* First-visit loading screen with the WhiteStores logo (shown once per browser session) */
+.ws-preloader { display: none; }
+
+html.ws-preloading .ws-preloader {
+  display: flex;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.55s ease, visibility 0.55s ease;
+}
+
+html.ws-preloading .ws-preloader.is-hiding {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.ws-preloader-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.ws-preloader-logo {
+  display: block;
+  width: min(230px, 58vw);
+  height: auto;
+  animation: wsPreloaderLogoIn 0.9s cubic-bezier(0.22, 0.7, 0.2, 1) both, wsPreloaderBreathe 2.2s ease-in-out 0.9s infinite;
+}
+
+.ws-preloader-bar {
+  position: relative;
+  width: 9rem;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #E9ECE8;
+}
+
+.ws-preloader-bar > span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 42%;
+  border-radius: 999px;
+  background: #A6F134;
+  animation: wsPreloaderSlide 1.15s cubic-bezier(0.45, 0, 0.25, 1) infinite;
+}
+
+@keyframes wsPreloaderLogoIn {
+  from { opacity: 0; transform: translate3d(0, 14px, 0) scale(0.94); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+}
+
+@keyframes wsPreloaderBreathe {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.035); }
+}
+
+@keyframes wsPreloaderSlide {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(240%); }
+}
+
+/* Hold the hero entrance until the loading screen is gone */
+html.ws-preloading .ws-hero .ws-hero-content * {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-preloader-logo,
+  .ws-preloader-bar > span {
+    animation: none !important;
+  }
+  .ws-preloader-bar > span { width: 100%; }
+  html.ws-preloading .ws-preloader { transition-duration: 0.01s; }
+}
+</style>
+<script>
+(function () {
+  var root = document.documentElement;
+  var isReload = false;
+  try {
+    var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (nav) isReload = nav.type === 'reload';
+    else if (window.performance && performance.navigation) isReload = performance.navigation.type === 1;
+  } catch (e) { /* ignore */ }
+
+  // Show on a page refresh (F5 / Ctrl+R / hard refresh) and on the first visit of a session
+  if (isReload) { root.classList.add('ws-preloading'); }
+  try {
+    if (!sessionStorage.getItem('wsPreloaderSeen')) {
+      sessionStorage.setItem('wsPreloaderSeen', '1');
+      root.classList.add('ws-preloading');
+    }
+  } catch (e) { /* storage blocked: only refreshes show the loading screen */ }
+})();
+</script>
+</head><body class="ui-1" data-mode="connect">
+<div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
+  <div class="ws-preloader-inner">
+    <img class="ws-preloader-logo" src="assets/whitestores-logo.png?v=ws-new-logo-2026" alt="WhiteStores" width="883" height="282"/>
+    <div class="ws-preloader-bar" aria-hidden="true"><span></span></div>
+  </div>
+</div>
+<script>
+(function () {
+  var root = document.documentElement;
+  var el = document.getElementById('ws-preloader');
+  if (!el) return;
+  if (!root.classList.contains('ws-preloading')) { el.parentNode.removeChild(el); return; }
+
+  var MIN_VISIBLE = 1000;  // keep the logo on screen long enough to register
+  var MAX_VISIBLE = 5000;  // never block the site longer than this
+  var startedAt = Date.now();
+  var finished = false;
+
+  function finish() {
+    if (finished) return;
+    finished = true;
+    var wait = Math.max(0, MIN_VISIBLE - (Date.now() - startedAt));
+    window.setTimeout(function () {
+      el.classList.add('is-hiding');
+      window.setTimeout(function () {
+        root.classList.remove('ws-preloading');
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, 600);
+    }, wait);
+  }
+
+  if (document.readyState === 'complete') finish();
+  else window.addEventListener('load', finish);
+  window.setTimeout(finish, MAX_VISIBLE);
+})();
+</script><header class="ws-navbar">
   <div class="ws-navbar-container">
     
     <!-- LEFT: Brand Logo (10-12% reduced, vertically centered) -->
@@ -6693,7 +6901,7 @@ header .ws-hero-badge {
           <span class="material-symbols-outlined ws-city-dd-chevron">expand_more</span>
         </button>
         <ul class="ws-city-dd-menu" role="listbox" aria-label="Select location" hidden>
-          <li role="none"><button type="button" class="ws-city-dd-option is-active" data-city="mumbai" aria-selected="true"><span>Mumbai</span></button></li>
+          <li role="none"><button type="button" class="ws-city-dd-option" data-city="mumbai" aria-selected="false"><span>Mumbai</span></button></li>
           <li role="none"><button type="button" class="ws-city-dd-option" data-city="bangalore" aria-selected="false"><span>Bengaluru</span></button></li>
           <li role="none"><button type="button" class="ws-city-dd-option" data-city="delhi" aria-selected="false"><span>Delhi</span></button></li>
         </ul>
@@ -6708,7 +6916,7 @@ header .ws-hero-badge {
         <div class="ws-map-stage">
           
           <!-- Floating Active Location Card -->
-                    <div class="ws-map-float-card" aria-live="polite">
+                    <div class="ws-map-float-card" aria-live="polite" hidden>
             <div class="ui-32">
               <span class="ws-float-card-temp ws-float-card-temp-style">
                 -18°C Ready
@@ -6862,7 +7070,7 @@ header .ws-hero-badge {
                 </g>
               </g>
 
-              <g id="ws-pin-mumbai" class="ws-map-pin is-active" data-city="mumbai" transform="translate(148.8, 318.8)" role="button" tabindex="0" aria-label="Mumbai Metropolitan">
+              <g id="ws-pin-mumbai" class="ws-map-pin" data-city="mumbai" transform="translate(148.8, 318.8)" role="button" tabindex="0" aria-label="Mumbai Metropolitan">
                 <circle cx="0" cy="0" r="14" class="ws-pin-pulse-ring" fill="none" stroke="#A6F134" stroke-width="2"/>
                 <ellipse cx="0" cy="5" rx="8" ry="3.5" fill="rgba(1, 49, 37, 0.25)"/>
                 <circle cx="0" cy="0" r="11" class="ws-pin-shield" fill="#FFFFFF" stroke="#013125" stroke-width="2" filter="drop-shadow(0 2px 4px rgba(1,49,37,0.2))"/>
@@ -6920,22 +7128,6 @@ header .ws-hero-badge {
               <span class="ws-cluster-count ws-cluster-count-style">
                 9 stores
               </span>
-            </div>
-          </div>
-
-          <!-- Location dropdown (panel) -->
-          <div class="ws-map-zone-row ws-map-zone-row-style">
-            <div class="ws-city-dd ws-location-dd ws-zone-dd">
-              <button type="button" class="ws-city-pill ws-zone-pill ws-city-dd-btn is-active" aria-expanded="false" aria-haspopup="listbox">
-                <span class="ws-city-dot ws-city-dot-style-44"></span>
-                <span class="ws-location-dd-label">Location</span>
-                <span class="material-symbols-outlined ws-city-dd-chevron">expand_more</span>
-              </button>
-              <ul class="ws-city-dd-menu" role="listbox" aria-label="Select location" hidden>
-                <li role="none"><button type="button" class="ws-city-dd-option is-active" data-city="mumbai" aria-selected="true"><span>Mumbai</span></button></li>
-                <li role="none"><button type="button" class="ws-city-dd-option" data-city="bangalore" aria-selected="false"><span>Bengaluru</span></button></li>
-                <li role="none"><button type="button" class="ws-city-dd-option" data-city="delhi" aria-selected="false"><span>Delhi</span></button></li>
-              </ul>
             </div>
           </div>
 
@@ -7586,8 +7778,8 @@ header .ws-hero-badge {
     if (!sections.length) return;
 
     sections.forEach(function (container) {
-      var currentCityId = 'mumbai';
-      var activeLocationId = '01';
+      var currentCityId = null; // no location selected by default
+      var activeLocationId = null;
 
       var listEl = container.querySelector('.ws-map-location-list');
       var floatCard = container.querySelector('.ws-map-float-card');
@@ -7777,6 +7969,7 @@ header .ws-hero-badge {
 
       function updateFloatCard(loc) {
         if (!floatCard || !loc) return;
+        floatCard.removeAttribute('hidden');
         var tempEl = floatCard.querySelector('.ws-float-card-temp');
         var titleEl = floatCard.querySelector('.ws-float-card-title');
         var regionEl = floatCard.querySelector('.ws-float-card-region');
@@ -7869,7 +8062,7 @@ header .ws-hero-badge {
 
       function setActiveLocation(id) {
         var cityData = NETWORK_DATA[currentCityId];
-        if (!cityData.locations || cityData.locations.length === 0) return;
+        if (!cityData || !cityData.locations || cityData.locations.length === 0) return;
 
         activeLocationId = id;
         var loc = cityData.locations.find(function (item) { return item.id === id; });
@@ -8025,6 +8218,77 @@ header .ws-hero-badge {
         syncCityDropdownActive();
       }
 
+      // Default list: every store from every city, grouped by city, none selected
+      function renderAllStores() {
+        if (!listEl) return;
+        var html = '';
+        Object.keys(NETWORK_DATA).forEach(function (cityKey) {
+          var cityData = NETWORK_DATA[cityKey];
+          html += '<li class="ws-loc-group" role="presentation">' + (CITY_LABELS[cityKey] || cityData.cityName) + '</li>';
+          cityData.locations.forEach(function (loc) {
+            html += '<li class="ws-loc-item" data-city="' + cityKey + '" data-id="' + loc.id + '" role="option" aria-selected="false" tabindex="0">';
+            html += '  <div class="ui-82">';
+            html += '    <span class="ws-loc-number ws-loc-number-style">' + loc.id + '</span>';
+            html += '    <div class="ui-84">';
+            html += '      <span class="ws-loc-name ws-loc-name-style">' + loc.name + '</span>';
+            html += '      <span class="ui-86">' + loc.region + '</span>';
+            html += '    </div>';
+            html += '  </div>';
+            html += '  <span class="ws-loc-arrow ws-loc-arrow-style">↗</span>';
+            html += '</li>';
+          });
+        });
+        listEl.innerHTML = html;
+
+        function pick(item) {
+          var cityKey = item.getAttribute('data-city');
+          var id = item.getAttribute('data-id');
+          if (cityKey && cityKey !== currentCityId) selectCity(cityKey);
+          setActiveLocation(id);
+        }
+        listEl.querySelectorAll('.ws-loc-item').forEach(function (item) {
+          item.addEventListener('click', function () { pick(item); });
+          item.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              pick(item);
+            }
+          });
+        });
+      }
+
+      function showEmptyState() {
+        currentCityId = null;
+        activeLocationId = null;
+
+        mapPins.forEach(function (pin) { pin.classList.remove('is-active'); });
+        statePaths.forEach(function (path) { path.classList.remove('is-active-state'); });
+        routeLines.forEach(function (route) {
+          route.classList.remove('is-active');
+          route.setAttribute('stroke', '#7BA684');
+          route.setAttribute('stroke-width', '1.5');
+        });
+
+        if (subnodesLayer) subnodesLayer.innerHTML = '';
+        if (floatCard) floatCard.setAttribute('hidden', '');
+        var totalStores = Object.keys(NETWORK_DATA).reduce(function (sum, key) {
+          return sum + NETWORK_DATA[key].locations.length;
+        }, 0);
+        if (clusterCount) clusterCount.textContent = totalStores + ' stores';
+        if (headerTitleEl) headerTitleEl.textContent = 'Stores';
+        if (footerPromptEl) footerPromptEl.textContent = 'Select a store';
+        if (footerTextEl) footerTextEl.textContent = totalStores + ' stores';
+        renderAllStores();
+
+        setViewBox({
+          x: defaultViewBox.x,
+          y: defaultViewBox.y,
+          width: defaultViewBox.width,
+          height: defaultViewBox.height
+        });
+        syncCityDropdownActive();
+      }
+
       function closeAllCityDropdowns() {
         locationDropdowns.forEach(function (dd) {
           dd.classList.remove('is-open');
@@ -8079,6 +8343,22 @@ header .ws-hero-badge {
 
       document.addEventListener('click', function (e) {
         if (!e.target.closest('.ws-location-dd')) closeAllCityDropdowns();
+
+        // Click outside the map UI: return to the default "nothing selected" view.
+        // composedPath() keeps the original ancestors even when the clicked node was re-rendered.
+        if (currentCityId === null) return;
+        var path = (typeof e.composedPath === 'function') ? e.composedPath() : [];
+        var insideMapUi = path.some(function (node) {
+          return node && node.classList && (
+            node.classList.contains('ws-map-stage') ||
+            node.classList.contains('ws-list-col') ||
+            node.classList.contains('ws-location-dd') ||
+            node.classList.contains('ws-map-stores-toggle') ||
+            node.classList.contains('ws-map-stores-backdrop') ||
+            node.classList.contains('ws-map-stores-close')
+          );
+        });
+        if (!insideMapUi) showEmptyState();
       });
 
       document.addEventListener('keydown', function (e) {
@@ -8111,8 +8391,8 @@ header .ws-hero-badge {
         });
       });
 
-      // Open on the selected city so store names stay clickable
-      selectCity('mumbai');
+      // Initial state: nothing selected. The visitor picks a location from the dropdown.
+      showEmptyState();
     });
   }
 
@@ -8121,6 +8401,135 @@ header .ws-hero-badge {
   } else {
     initNetworkMap();
   }
+})();
+</script>
+<script>
+/* Scroll reveal: each section's content rises from the bottom as it enters the viewport */
+(function () {
+  'use strict';
+  if (!('IntersectionObserver' in window)) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  function isContent(el) {
+    var tag = el.tagName;
+    if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'TEMPLATE') return false;
+    var pos = window.getComputedStyle(el).position;
+    return pos !== 'absolute' && pos !== 'fixed';
+  }
+
+  function elementChildren(el) {
+    return Array.prototype.filter.call(el.children, isContent);
+  }
+
+  // Cards laid out in a grid / wrapping row get revealed one after another
+  function isCardGroup(el) {
+    var cs = window.getComputedStyle(el);
+    var multiColumn = cs.display === 'grid' || (cs.display === 'flex' && cs.flexWrap !== 'nowrap');
+    var kids = elementChildren(el);
+    return multiColumn && kids.length >= 2 && kids.length <= 12;
+  }
+
+  function collectTargets(section) {
+    var container = section;
+    for (var depth = 0; depth < 3; depth++) {
+      var kids = elementChildren(container);
+      if (kids.length === 1 && kids[0].tagName === 'DIV') container = kids[0];
+      else break;
+    }
+    var targets = [];
+    elementChildren(container).forEach(function (block) {
+      if (isCardGroup(block)) {
+        elementChildren(block).forEach(function (card, i) {
+          targets.push({ el: card, delay: Math.min(i % 4, 3) * 90 });
+        });
+      } else {
+        targets.push({ el: block, delay: 0 });
+      }
+    });
+    return targets;
+  }
+
+  function reveal(item, animate) {
+    var el = item.el;
+    if (!animate) {
+      el.classList.remove('ws-reveal', 'ws-reveal-in', 'ws-reveal-ready');
+      el.style.removeProperty('--ws-reveal-delay');
+      return;
+    }
+    el.classList.add('ws-reveal-in');
+    window.setTimeout(function () {
+      el.classList.remove('ws-reveal', 'ws-reveal-in', 'ws-reveal-ready');
+      el.style.removeProperty('--ws-reveal-delay');
+    }, 1000 + item.delay);
+  }
+
+  function init() {
+    var sections = document.querySelectorAll('main section');
+    var byElement = new Map();
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var item = byElement.get(entry.target);
+        if (!item) return;
+        if (entry.isIntersecting) {
+          observer.unobserve(entry.target);
+          byElement.delete(entry.target);
+          reveal(item, true);
+        } else if (entry.boundingClientRect.top < 0) {
+          // Already scrolled past (e.g. page reloaded mid-scroll): show without animation
+          observer.unobserve(entry.target);
+          byElement.delete(entry.target);
+          reveal(item, false);
+        }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
+
+    Array.prototype.forEach.call(sections, function (section, index) {
+      if (index === 0) return; // hero has its own load animation
+      collectTargets(section).forEach(function (item) {
+        item.el.classList.add('ws-reveal');
+        if (item.delay) item.el.style.setProperty('--ws-reveal-delay', item.delay + 'ms');
+        byElement.set(item.el, item);
+        observer.observe(item.el);
+      });
+    });
+
+    // Enable transitions after the hidden state has been painted (avoids a fade-out flash)
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () {
+        byElement.forEach(function (item, el) { el.classList.add('ws-reveal-ready'); });
+      });
+    });
+
+    // Safety net for fast scrolling / anchor jumps: elements skipped between two frames
+    // never fire an observer callback, so sweep the pending ones on scroll.
+    var sweepQueued = false;
+    function sweep() {
+      sweepQueued = false;
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      byElement.forEach(function (item, el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom < 0) {
+          observer.unobserve(el);
+          byElement.delete(el);
+          reveal(item, false);
+        } else if (r.top < vh * 0.9) {
+          observer.unobserve(el);
+          byElement.delete(el);
+          reveal(item, true);
+        }
+      });
+    }
+    function queueSweep() {
+      if (sweepQueued || !byElement.size) return;
+      sweepQueued = true;
+      window.requestAnimationFrame(sweep);
+    }
+    window.addEventListener('scroll', queueSweep, { passive: true });
+    window.addEventListener('resize', queueSweep);
+  }
+
+  // The script sits at the end of <body>, so the content above is already parsed
+  init();
 })();
 </script>
 </body>
