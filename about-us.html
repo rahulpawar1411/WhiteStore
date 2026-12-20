@@ -7316,6 +7316,19 @@ html.ws-preloading .ws-preloader.is-hiding {
   to   { transform: translateX(240%); }
 }
 
+/* No scrolling while the loading screen is visible (gutter reserved so the page does not shift afterwards) */
+html.ws-preloading {
+  overflow: hidden !important;
+  scrollbar-gutter: stable;
+}
+html.ws-preloading body {
+  overflow: hidden !important;
+}
+html.ws-preloading .ws-preloader {
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
 /* Hold the hero entrance until the loading screen is gone */
 html.ws-preloading .ws-hero .ws-hero-content * {
   animation-play-state: paused !important;
@@ -7350,6 +7363,91 @@ html.ws-preloading .ws-hero .ws-hero-content * {
   } catch (e) { /* storage blocked: only refreshes show the loading screen */ }
 })();
 </script>
+<style id="ws-icon-font-guard-css">
+/* Icon names (e.g. "expand_more", "arrow_forward") are ligature text: keep them invisible and
+   icon-sized until the Material Symbols font has loaded, so no raw text flashes in menus/buttons. */
+html:not(.ws-icons-ready) .material-symbols-outlined {
+  visibility: hidden;
+  width: 1em;
+  max-width: 1em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+</style>
+<script>
+(function () {
+  var root = document.documentElement;
+  var done = false;
+  function ready() {
+    if (done) return;
+    done = true;
+    root.classList.add('ws-icons-ready');
+  }
+  try {
+    if (document.fonts && document.fonts.load) {
+      // Reveal icons only once the font itself is usable (never show raw ligature text).
+      document.fonts.load('24px "Material Symbols Outlined"', 'expand_more').then(function (faces) {
+        if (faces && faces.length) ready();
+      }, function () {});
+    } else {
+      ready();
+    }
+  } catch (e) { ready(); }
+})();
+</script>
+<style id="ws-hamburger-anim-css">
+/* Hamburger icon animation: lively idle shape, hover stretch, springy morph into an X, tap ripple */
+.ws-mobile-menu-pill { position: relative !important; overflow: visible !important; -webkit-tap-highlight-color: transparent; }
+.ws-mobile-menu-pill::after {
+  content: "";
+  position: absolute;
+  inset: -2px -4px;
+  border-radius: 9999px;
+  background: rgba(166, 241, 52, 0.38);
+  opacity: 0;
+  transform: scale(0.55);
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.35s ease;
+  pointer-events: none;
+}
+.ws-mobile-menu-pill:active::after { opacity: 1; transform: scale(1); transition-duration: 0.12s; }
+
+.ws-mobile-menu-pill .ws-hamburger-bar {
+  transform-origin: 50% 50% !important;
+  transition:
+    transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1),
+    width 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.22s ease,
+    background-color 0.3s ease !important;
+}
+/* Idle: staggered bar lengths */
+.ws-mobile-menu-pill:not([aria-expanded="true"]) .ws-hamburger-bar:nth-child(1) { width: 20px !important; }
+.ws-mobile-menu-pill:not([aria-expanded="true"]) .ws-hamburger-bar:nth-child(2) { width: 14px !important; }
+.ws-mobile-menu-pill:not([aria-expanded="true"]) .ws-hamburger-bar:nth-child(3) { width: 17px !important; }
+/* Hover / focus: bars even out */
+.ws-mobile-menu-pill:not([aria-expanded="true"]):hover .ws-hamburger-bar,
+.ws-mobile-menu-pill:not([aria-expanded="true"]):focus-visible .ws-hamburger-bar { width: 20px !important; background-color: #013125 !important; }
+
+/* Open: top and bottom bars cross into an X, middle bar slides out */
+.ws-mobile-menu-pill[aria-expanded="true"] { transform: rotate(90deg); }
+.ws-mobile-menu-pill[aria-expanded="true"] .ws-hamburger-bar { width: 20px !important; }
+.ws-mobile-menu-pill[aria-expanded="true"] .ws-hamburger-bar:nth-child(1) { transform: translateY(5.5px) rotate(45deg) !important; transition-delay: 0.04s !important; }
+.ws-mobile-menu-pill[aria-expanded="true"] .ws-hamburger-bar:nth-child(2) { opacity: 0 !important; transform: translateX(14px) scaleX(0) !important; }
+.ws-mobile-menu-pill[aria-expanded="true"] .ws-hamburger-bar:nth-child(3) { transform: translateY(-5.5px) rotate(-45deg) !important; transition-delay: 0.08s !important; }
+.ws-mobile-menu-pill { transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ws-mobile-menu-pill,
+  .ws-mobile-menu-pill::after,
+  .ws-mobile-menu-pill .ws-hamburger-bar { transition-duration: 0.01s !important; transition-delay: 0s !important; }
+}
+</style>
+<style id="ws-hero-text-gap-css">
+/* Tighter spacing between the hero description and the supporting line below it */
+.ws-hero p.ws-hero-desc + p.ws-hero-subtext,
+.ws-hero-content p.ws-hero-desc + p.ws-hero-subtext {
+  margin-top: -0.625rem !important;
+}
+</style>
 </head>
 <body class="ui-2">
 <div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
