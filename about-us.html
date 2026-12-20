@@ -7484,7 +7484,7 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
   if (!el) return;
   if (!root.classList.contains('ws-preloading')) { el.parentNode.removeChild(el); return; }
 
-  var MIN_VISIBLE = 0;     // no fixed minimum: hide as soon as the page content has loaded
+  var MIN_VISIBLE = 5000;  // loading screen stays at least 5 seconds (longer if content is still loading)
   var MAX_VISIBLE = 15000; // safety limit: if content is still loading, wait for it up to this long
   var startedAt = Date.now();
   var finished = false;
