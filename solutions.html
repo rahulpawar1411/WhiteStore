@@ -6940,6 +6940,49 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
   margin-top: -0.625rem !important;
 }
 </style>
+<style id="ws-hero-lines-css">
+.ws-hero-lead,
+.ws-hero-line { display: inline; }
+.ws-hero-break { display: none; }
+.ws-hero h1.ws-hero-title .ws-hero-lead,
+.ws-hero h1.ws-hero-title .ws-hero-line {
+  color: #013125 !important;
+}
+@media (min-width: 640px) {
+  .ws-hero h1.ws-hero-title .ws-hero-break { display: block; }
+}
+@media (max-width: 639px) {
+  .ws-hero h1.ws-hero-title {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.08rem !important;
+    text-wrap: unset !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-lead {
+    display: block;
+    font-size: clamp(2.75rem, 13vw, 3.35rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -0.04em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line {
+    display: block;
+    font-size: clamp(1.8rem, 8.2vw, 2.15rem) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.03em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+    white-space: nowrap;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-12,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-13,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-14 {
+    color: #436900 !important;
+  }
+}
+</style>
 </head>
 <body class="ui-1">
 <div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
@@ -7060,8 +7103,8 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
     <div class="ui-10">
       
       <!-- Main Heading -->
-      <h1 class="ws-hero-title ws-hero-title-style">
-        The infrastructure behind <span class="ui-12">better food-commerce operations.</span>
+      <h1 class="ws-hero-title ws-hero-title-style" aria-label="The infrastructure behind better food-commerce operations.">
+        <span class="ws-hero-lead">The</span> <span class="ws-hero-line">infrastructure behind</span> <span class="ws-hero-line"><span class="ui-12">better food-commerce</span></span> <span class="ws-hero-line"><span class="ui-12">operations.</span></span>
       </h1>
 
       <!-- Luminous Accent Line -->
@@ -7077,20 +7120,11 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
         Storage, fulfillment &amp; quick kitchen facilities engineered to operate independently or as a unified food-commerce network.
       </p>
 
-      <!-- CTA Buttons: 1 Aligned Row on Desktop, Consistent Height & Gap -->
+      <!-- CTA Buttons -->
       <div class="ws-solutions-hero-actions ws-solutions-hero-actions-style">
         <a class="ws-solutions-btn ws-solutions-btn-primary ws-hero-btn-primary hover-group" href="partner-with-us.html">
           <span>Partner With Us</span>
           <span class="material-symbols-outlined ui-17">arrow_forward</span>
-        </a>
-        <a class="ws-solutions-btn ws-solutions-btn-secondary ws-hero-btn-secondary" href="#storage-distribution">
-          <span>01. Storage &amp; Distribution</span>
-        </a>
-        <a class="ws-solutions-btn ws-solutions-btn-secondary ws-hero-btn-secondary" href="#commerce-operations">
-          <span>02. Commerce Operations</span>
-        </a>
-        <a class="ws-solutions-btn ws-solutions-btn-secondary ws-hero-btn-secondary" href="#quick-kitchen">
-          <span>03. Quick Kitchen</span>
         </a>
       </div>
 

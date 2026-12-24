@@ -7279,6 +7279,49 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
   margin-top: -0.625rem !important;
 }
 </style>
+<style id="ws-hero-lines-css">
+.ws-hero-lead,
+.ws-hero-line { display: inline; }
+.ws-hero-break { display: none; }
+.ws-hero h1.ws-hero-title .ws-hero-lead,
+.ws-hero h1.ws-hero-title .ws-hero-line {
+  color: #013125 !important;
+}
+@media (min-width: 640px) {
+  .ws-hero h1.ws-hero-title .ws-hero-break { display: block; }
+}
+@media (max-width: 639px) {
+  .ws-hero h1.ws-hero-title {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.08rem !important;
+    text-wrap: unset !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-lead {
+    display: block;
+    font-size: clamp(2.75rem, 13vw, 3.35rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -0.04em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line {
+    display: block;
+    font-size: clamp(1.8rem, 8.2vw, 2.15rem) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.03em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+    white-space: nowrap;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-12,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-13,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-14 {
+    color: #436900 !important;
+  }
+}
+</style>
 </head><body class="ui-1">
 <div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
   <div class="ws-preloader-inner">
@@ -7391,7 +7434,8 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
     <div class="ui-11">
       
       <!-- Main Heading -->
-      <h1 class="ws-hero-title ws-hero-title-style">Space for your products. <span class="ui-13">Structure for your operations.</span>
+      <h1 class="ws-hero-title ws-hero-title-style" aria-label="Space for your products. Structure for your operations.">
+        <span class="ws-hero-lead">Space</span> <span class="ws-hero-line">for your products.</span> <span class="ws-hero-line"><span class="ui-13">Structure for</span></span> <span class="ws-hero-line"><span class="ui-13">your operations.</span></span>
       </h1>
 
       <!-- Luminous Accent Line -->

@@ -7459,6 +7459,49 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
 .ui-98 > .ui-99 .ui-40 { font-size: 0.8125rem; line-height: 1.5; }
 .ui-98 > .ui-99 .ui-102 { margin-top: 0.75rem; padding-top: 0.375rem; font-size: 11px; }
 </style>
+<style id="ws-hero-lines-css">
+.ws-hero-lead,
+.ws-hero-line { display: inline; }
+.ws-hero-break { display: none; }
+.ws-hero h1.ws-hero-title .ws-hero-lead,
+.ws-hero h1.ws-hero-title .ws-hero-line {
+  color: #013125 !important;
+}
+@media (min-width: 640px) {
+  .ws-hero h1.ws-hero-title .ws-hero-break { display: block; }
+}
+@media (max-width: 639px) {
+  .ws-hero h1.ws-hero-title {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.08rem !important;
+    text-wrap: unset !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-lead {
+    display: block;
+    font-size: clamp(2.75rem, 13vw, 3.35rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -0.04em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line {
+    display: block;
+    font-size: clamp(1.8rem, 8.2vw, 2.15rem) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.03em !important;
+    font-weight: 700 !important;
+    color: #013125 !important;
+    white-space: nowrap;
+  }
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-12,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-13,
+  .ws-hero h1.ws-hero-title .ws-hero-line .ui-14 {
+    color: #436900 !important;
+  }
+}
+</style>
 </head><body class="ui-1">
 <div id="ws-preloader" class="ws-preloader" role="status" aria-live="polite" aria-label="Loading WhiteStores">
   <div class="ws-preloader-inner">
@@ -7571,7 +7614,8 @@ html:not(.ws-icons-ready) .material-symbols-outlined {
     <div class="ui-11">
       
       <!-- Main Heading -->
-      <h1 class="ws-hero-title ws-hero-title-style">Kitchen operations made simpler <span class="ui-13">for growing food brands.</span>
+      <h1 class="ws-hero-title ws-hero-title-style" aria-label="Kitchen operations made simpler for growing food brands.">
+        <span class="ws-hero-lead">Kitchen</span> <span class="ws-hero-line">operations</span> <span class="ws-hero-line">made simpler</span> <span class="ws-hero-line"><span class="ui-13">for growing</span></span> <span class="ws-hero-line"><span class="ui-13">food brands.</span></span>
       </h1>
 
       <!-- Luminous Accent Line -->
